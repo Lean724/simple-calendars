@@ -722,6 +722,48 @@ export class HaCalendarCardEditor extends LitElement {
                 </div>
               `}
         </div>
+
+        <!-- Interactions Section -->
+        <div class="section-card">
+          <div class="section-header">
+            <ha-icon icon="mdi:gesture-tap"></ha-icon>
+            <span>${strings.editorInteractionsSection}</span>
+          </div>
+          <ha-form
+            .hass=${this.hass}
+            .data=${{
+              tap_action: this._config.tap_action ?? { action: 'none' },
+              double_tap_action: this._config.double_tap_action ?? { action: 'none' },
+              hold_action: this._config.hold_action ?? { action: 'none' },
+            }}
+            .schema=${[
+              {
+                name: 'tap_action',
+                label: strings.editorTapAction,
+                selector: { ui_action: { default_action: 'none' } },
+              },
+              {
+                name: 'double_tap_action',
+                label: strings.editorDoubleTapAction,
+                selector: { ui_action: { default_action: 'none' } },
+              },
+              {
+                name: 'hold_action',
+                label: strings.editorHoldAction,
+                selector: { ui_action: { default_action: 'none' } },
+              },
+            ]}
+            .computeLabel=${(s: { label?: string; name: string }) => s.label || s.name}
+            @value-changed=${(e: CustomEvent<{ value?: Record<string, unknown> }>) => {
+              e.stopPropagation();
+              if (!e.detail?.value || !this._config) return;
+              this._emitConfig({
+                ...this._config,
+                ...e.detail.value,
+              } as AnyCalendarCardConfig);
+            }}
+          ></ha-form>
+        </div>
       </div>
     `;
   }

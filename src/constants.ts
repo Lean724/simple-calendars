@@ -127,6 +127,10 @@ export interface TranslationStrings {
   editorCustomColor: string;
   editorRemove: string;
   editorNoEntities: string;
+  editorInteractionsSection: string;
+  editorTapAction: string;
+  editorDoubleTapAction: string;
+  editorHoldAction: string;
 }
 
 export const TRANSLATIONS: Record<SupportedLanguage, TranslationStrings> = {
@@ -217,6 +221,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationStrings> = {
     editorCustomColor: 'Color',
     editorRemove: 'Quitar calendario',
     editorNoEntities: 'No has agregado calendarios todavía.',
+    editorInteractionsSection: 'Interacciones',
+    editorTapAction: 'Acción al tocar',
+    editorDoubleTapAction: 'Acción al doble toque',
+    editorHoldAction: 'Acción al mantener pulsado',
   },
   'zh-Hans': {
     today: '今天',
@@ -305,6 +313,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationStrings> = {
     editorCustomColor: '颜色',
     editorRemove: '移除日历',
     editorNoEntities: '尚未添加任何日历。',
+    editorInteractionsSection: '交互操作',
+    editorTapAction: '点击操作',
+    editorDoubleTapAction: '双击操作',
+    editorHoldAction: '长按操作',
   },
   de: {
     today: 'Heute',
@@ -393,6 +405,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationStrings> = {
     editorCustomColor: 'Farbe',
     editorRemove: 'Kalender entfernen',
     editorNoEntities: 'Noch keine Kalender hinzugefügt.',
+    editorInteractionsSection: 'Interaktionen',
+    editorTapAction: 'Tipp-Aktion',
+    editorDoubleTapAction: 'Doppeltipp-Aktion',
+    editorHoldAction: 'Gedrückthalten-Aktion',
   },
   en: {
     today: 'Today',
@@ -481,6 +497,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationStrings> = {
     editorCustomColor: 'Color',
     editorRemove: 'Remove calendar',
     editorNoEntities: 'No calendars added yet.',
+    editorInteractionsSection: 'Interactions',
+    editorTapAction: 'Tap action',
+    editorDoubleTapAction: 'Double tap action',
+    editorHoldAction: 'Hold action',
   },
   pt: {
     today: 'Hoje',
@@ -569,6 +589,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationStrings> = {
     editorCustomColor: 'Cor',
     editorRemove: 'Remover calendário',
     editorNoEntities: 'Nenhum calendário adicionado ainda.',
+    editorInteractionsSection: 'Interações',
+    editorTapAction: 'Ação de toque',
+    editorDoubleTapAction: 'Ação de toque duplo',
+    editorHoldAction: 'Ação ao manter pressionado',
   },
   it: {
     today: 'Oggi',
@@ -657,6 +681,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationStrings> = {
     editorCustomColor: 'Colore',
     editorRemove: 'Rimuovi calendario',
     editorNoEntities: 'Nessun calendario ancora aggiunto.',
+    editorInteractionsSection: 'Interazioni',
+    editorTapAction: 'Azione tocco',
+    editorDoubleTapAction: 'Azione doppio tocco',
+    editorHoldAction: 'Azione pressione prolungata',
   },
   fr: {
     today: "Aujourd'hui",
@@ -745,6 +773,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationStrings> = {
     editorCustomColor: 'Couleur',
     editorRemove: 'Supprimer le calendrier',
     editorNoEntities: 'Aucun calendrier ajouté pour le moment.',
+    editorInteractionsSection: 'Interactions',
+    editorTapAction: 'Action appui',
+    editorDoubleTapAction: 'Action double appui',
+    editorHoldAction: 'Action appui long',
   },
   ru: {
     today: 'Сегодня',
@@ -833,6 +865,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationStrings> = {
     editorCustomColor: 'Цвет',
     editorRemove: 'Удалить календарь',
     editorNoEntities: 'Календари пока не добавлены.',
+    editorInteractionsSection: 'Взаимодействия',
+    editorTapAction: 'Действие нажатия',
+    editorDoubleTapAction: 'Действие двойного нажатия',
+    editorHoldAction: 'Действие удержания',
   },
   pl: {
     today: 'Dzisiaj',
@@ -921,6 +957,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationStrings> = {
     editorCustomColor: 'Kolor',
     editorRemove: 'Usuń kalendarz',
     editorNoEntities: 'Nie dodano jeszcze żadnych kalendarzy.',
+    editorInteractionsSection: 'Interakcje',
+    editorTapAction: 'Akcja dotknięcia',
+    editorDoubleTapAction: 'Akcja podwójnego dotknięcia',
+    editorHoldAction: 'Akcja przytrzymania',
   },
   nl: {
     today: 'Vandaag',
@@ -1009,6 +1049,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, TranslationStrings> = {
     editorCustomColor: 'Kleur',
     editorRemove: 'Agenda verwijderen',
     editorNoEntities: "Nog geen agenda's toegevoegd.",
+    editorInteractionsSection: 'Interacties',
+    editorTapAction: 'Tik-actie',
+    editorDoubleTapAction: 'Dubbeltik-actie',
+    editorHoldAction: 'Ingedrukt houden-actie',
   },
 };
 

@@ -32,6 +32,15 @@ import {
   isSameDay,
   startOfDay,
 } from '../utils/date-utils';
+import {
+  ActionGestureController,
+  type ActionTargetConfig,
+  type ActionTrigger,
+  fireHassAction,
+  hasAction,
+  hasAnyAction,
+  isInteractiveTarget,
+} from '../utils/action-gesture-controller';
 import '../components/calendar-header';
 import '../components/event-dialog';
 
@@ -94,6 +103,7 @@ export abstract class BaseCalendarCard<
   private _lastFetchKey = '';
   private _fetchRequestId = 0;
   private _tickerId?: number;
+  private _gestures = new ActionGestureController();
 
   public connectedCallback(): void {
     super.connectedCallback();
@@ -129,6 +139,7 @@ export abstract class BaseCalendarCard<
       window.clearInterval(this._tickerId);
       this._tickerId = undefined;
     }
+    this._gestures.destroy();
   }
 
   public static async getConfigElement(): Promise<HTMLElement> {
@@ -423,6 +434,78 @@ export abstract class BaseCalendarCard<
     );
   }
 
+  private _getCardActionConfig(entities: NormalizedCalendarEntity[]): ActionTargetConfig {
+    return {
+      entity: entities[0]?.entity,
+      tap_action: this._config?.tap_action ?? { action: 'none' },
+      double_tap_action: this._config?.double_tap_action ?? { action: 'none' },
+      hold_action: this._config?.hold_action ?? { action: 'none' },
+    };
+  }
+
+  private _dispatchCardAction(
+    entities: NormalizedCalendarEntity[],
+    action: ActionTrigger,
+  ): void {
+    fireHassAction(this, this._getCardActionConfig(entities), action);
+  }
+
+  private _handleCardPointerDown(
+    ev: PointerEvent,
+    entities: NormalizedCalendarEntity[],
+  ): void {
+    if (isInteractiveTarget(ev)) return;
+    const cfg = this._getCardActionConfig(entities);
+    if (!hasAnyAction(cfg)) return;
+    this._gestures.handlePointerDown(ev, 'card', cfg, (action) =>
+      this._dispatchCardAction(entities, action),
+    );
+  }
+
+  private _handleCardPointerMove(ev: PointerEvent): void {
+    this._gestures.handlePointerMove(ev, 'card');
+  }
+
+  private _handleCardPointerUp(
+    ev: PointerEvent,
+    entities: NormalizedCalendarEntity[],
+  ): void {
+    if (isInteractiveTarget(ev)) {
+      this._gestures.handlePointerCancel('card');
+      return;
+    }
+    const cfg = this._getCardActionConfig(entities);
+    if (!hasAnyAction(cfg)) return;
+    this._gestures.handlePointerUp(ev, 'card', cfg, (action) =>
+      this._dispatchCardAction(entities, action),
+    );
+  }
+
+  private _handleCardPointerCancel(): void {
+    this._gestures.handlePointerCancel('card');
+  }
+
+  private _handleCardContextMenu(
+    ev: Event,
+    entities: NormalizedCalendarEntity[],
+  ): void {
+    if (isInteractiveTarget(ev)) return;
+    this._gestures.handleContextMenu(ev, 'card', this._getCardActionConfig(entities));
+  }
+
+  private _handleCardKeyDown(
+    ev: KeyboardEvent,
+    entities: NormalizedCalendarEntity[],
+  ): void {
+    if (isInteractiveTarget(ev)) return;
+    const cfg = this._getCardActionConfig(entities);
+    if (!hasAction(cfg.tap_action)) return;
+    if (ev.key === 'Enter' || ev.key === ' ') {
+      ev.preventDefault();
+      this._dispatchCardAction(entities, 'tap');
+    }
+  }
+
   protected render() {
     if (!this._config) return nothing;
 
@@ -437,9 +520,25 @@ export abstract class BaseCalendarCard<
     const showToggles = this._config.show_entity_toggles !== false;
     const minimal = this.isMinimalSurface();
     const surface = computeCardSurfaceStyle(this._config);
+    const cardActionCfg = this._getCardActionConfig(entities);
+    const isCardInteractive = hasAnyAction(cardActionCfg);
+    const cardStyle = isCardInteractive
+      ? `${surface.style}${surface.style ? ';' : ''}cursor:pointer;`
+      : surface.style;
 
     return html`
-      <ha-card class=${surface.className} style=${surface.style}>
+      <ha-card
+        class=${surface.className}
+        style=${cardStyle}
+        tabindex=${isCardInteractive ? '0' : nothing}
+        role=${isCardInteractive ? 'button' : nothing}
+        @pointerdown=${isCardInteractive ? (e: PointerEvent) => this._handleCardPointerDown(e, entities) : nothing}
+        @pointermove=${isCardInteractive ? (e: PointerEvent) => this._handleCardPointerMove(e) : nothing}
+        @pointerup=${isCardInteractive ? (e: PointerEvent) => this._handleCardPointerUp(e, entities) : nothing}
+        @pointercancel=${isCardInteractive ? () => this._handleCardPointerCancel() : nothing}
+        @contextmenu=${isCardInteractive ? (e: Event) => this._handleCardContextMenu(e, entities) : nothing}
+        @keydown=${isCardInteractive ? (e: KeyboardEvent) => this._handleCardKeyDown(e, entities) : nothing}
+      >
         ${!minimal || this._loading
           ? html`<div class="loading-bar ${this._loading ? 'active' : ''}"></div>`
           : nothing}

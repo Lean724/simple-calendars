@@ -1,4 +1,4 @@
-const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day-card", Q = "simple-calendar-focus-event-card", ut = "simple-calendar-card-editor", Ye = "ha-calendar-month-card", Ve = "ha-calendar-day-card", qe = "simple-calendar-event-card", Ze = "ha-calendar-event-card", M = [
+const Dt = "2.1.0", _e = "simple-calendar-month-card", pe = "simple-calendar-day-card", J = "simple-calendar-focus-event-card", vt = "simple-calendar-card-editor", Xe = "ha-calendar-month-card", Ze = "ha-calendar-day-card", Qe = "simple-calendar-event-card", Je = "ha-calendar-event-card", M = [
   "#1a73e8",
   "#e67c73",
   "#33b679",
@@ -9,7 +9,7 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
   "#0b8043",
   "#3f51b5",
   "#d81b60"
-], Te = "mdi:calendar", Xe = {
+], Ne = "mdi:calendar", et = {
   en: "English",
   es: "Español",
   "zh-Hans": "简体中文",
@@ -20,7 +20,7 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
   ru: "Русский",
   pl: "Polski",
   nl: "Nederlands"
-}, mt = {
+}, yt = {
   es: {
     today: "Hoy",
     prev: "Anterior",
@@ -107,7 +107,11 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
     editorCustomIcon: "Ícono (mdi:...)",
     editorCustomColor: "Color",
     editorRemove: "Quitar calendario",
-    editorNoEntities: "No has agregado calendarios todavía."
+    editorNoEntities: "No has agregado calendarios todavía.",
+    editorInteractionsSection: "Interacciones",
+    editorTapAction: "Acción al tocar",
+    editorDoubleTapAction: "Acción al doble toque",
+    editorHoldAction: "Acción al mantener pulsado"
   },
   "zh-Hans": {
     today: "今天",
@@ -195,7 +199,11 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
     editorCustomIcon: "图标 (mdi:...)",
     editorCustomColor: "颜色",
     editorRemove: "移除日历",
-    editorNoEntities: "尚未添加任何日历。"
+    editorNoEntities: "尚未添加任何日历。",
+    editorInteractionsSection: "交互操作",
+    editorTapAction: "点击操作",
+    editorDoubleTapAction: "双击操作",
+    editorHoldAction: "长按操作"
   },
   de: {
     today: "Heute",
@@ -283,7 +291,11 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
     editorCustomIcon: "Symbol (mdi:...)",
     editorCustomColor: "Farbe",
     editorRemove: "Kalender entfernen",
-    editorNoEntities: "Noch keine Kalender hinzugefügt."
+    editorNoEntities: "Noch keine Kalender hinzugefügt.",
+    editorInteractionsSection: "Interaktionen",
+    editorTapAction: "Tipp-Aktion",
+    editorDoubleTapAction: "Doppeltipp-Aktion",
+    editorHoldAction: "Gedrückthalten-Aktion"
   },
   en: {
     today: "Today",
@@ -371,7 +383,11 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
     editorCustomIcon: "Icon (mdi:...)",
     editorCustomColor: "Color",
     editorRemove: "Remove calendar",
-    editorNoEntities: "No calendars added yet."
+    editorNoEntities: "No calendars added yet.",
+    editorInteractionsSection: "Interactions",
+    editorTapAction: "Tap action",
+    editorDoubleTapAction: "Double tap action",
+    editorHoldAction: "Hold action"
   },
   pt: {
     today: "Hoje",
@@ -459,7 +475,11 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
     editorCustomIcon: "Ícone (mdi:...)",
     editorCustomColor: "Cor",
     editorRemove: "Remover calendário",
-    editorNoEntities: "Nenhum calendário adicionado ainda."
+    editorNoEntities: "Nenhum calendário adicionado ainda.",
+    editorInteractionsSection: "Interações",
+    editorTapAction: "Ação de toque",
+    editorDoubleTapAction: "Ação de toque duplo",
+    editorHoldAction: "Ação ao manter pressionado"
   },
   it: {
     today: "Oggi",
@@ -547,7 +567,11 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
     editorCustomIcon: "Icona (mdi:...)",
     editorCustomColor: "Colore",
     editorRemove: "Rimuovi calendario",
-    editorNoEntities: "Nessun calendario ancora aggiunto."
+    editorNoEntities: "Nessun calendario ancora aggiunto.",
+    editorInteractionsSection: "Interazioni",
+    editorTapAction: "Azione tocco",
+    editorDoubleTapAction: "Azione doppio tocco",
+    editorHoldAction: "Azione pressione prolungata"
   },
   fr: {
     today: "Aujourd'hui",
@@ -635,7 +659,11 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
     editorCustomIcon: "Icône (mdi:...)",
     editorCustomColor: "Couleur",
     editorRemove: "Supprimer le calendrier",
-    editorNoEntities: "Aucun calendrier ajouté pour le moment."
+    editorNoEntities: "Aucun calendrier ajouté pour le moment.",
+    editorInteractionsSection: "Interactions",
+    editorTapAction: "Action appui",
+    editorDoubleTapAction: "Action double appui",
+    editorHoldAction: "Action appui long"
   },
   ru: {
     today: "Сегодня",
@@ -723,7 +751,11 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
     editorCustomIcon: "Значок (mdi:...)",
     editorCustomColor: "Цвет",
     editorRemove: "Удалить календарь",
-    editorNoEntities: "Календари пока не добавлены."
+    editorNoEntities: "Календари пока не добавлены.",
+    editorInteractionsSection: "Взаимодействия",
+    editorTapAction: "Действие нажатия",
+    editorDoubleTapAction: "Действие двойного нажатия",
+    editorHoldAction: "Действие удержания"
   },
   pl: {
     today: "Dzisiaj",
@@ -811,7 +843,11 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
     editorCustomIcon: "Ikona (mdi:...)",
     editorCustomColor: "Kolor",
     editorRemove: "Usuń kalendarz",
-    editorNoEntities: "Nie dodano jeszcze żadnych kalendarzy."
+    editorNoEntities: "Nie dodano jeszcze żadnych kalendarzy.",
+    editorInteractionsSection: "Interakcje",
+    editorTapAction: "Akcja dotknięcia",
+    editorDoubleTapAction: "Akcja podwójnego dotknięcia",
+    editorHoldAction: "Akcja przytrzymania"
   },
   nl: {
     today: "Vandaag",
@@ -899,9 +935,13 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
     editorCustomIcon: "Pictogram (mdi:...)",
     editorCustomColor: "Kleur",
     editorRemove: "Agenda verwijderen",
-    editorNoEntities: "Nog geen agenda's toegevoegd."
+    editorNoEntities: "Nog geen agenda's toegevoegd.",
+    editorInteractionsSection: "Interacties",
+    editorTapAction: "Tik-actie",
+    editorDoubleTapAction: "Dubbeltik-actie",
+    editorHoldAction: "Ingedrukt houden-actie"
   }
-}, St = [
+}, At = [
   "en",
   "es",
   "zh-Hans",
@@ -912,7 +952,7 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
   "ru",
   "pl",
   "nl"
-], Ct = {
+], Tt = {
   en: "en-US",
   es: "es-ES",
   "zh-Hans": "zh-CN",
@@ -924,19 +964,19 @@ const Et = "2.1.0", fe = "simple-calendar-month-card", de = "simple-calendar-day
   pl: "pl-PL",
   nl: "nl-NL"
 };
-function gt(t, e) {
+function ft(t, e) {
   var a;
-  if (t && St.includes(t))
+  if (t && At.includes(t))
     return t;
   const i = (((a = e == null ? void 0 : e.locale) == null ? void 0 : a.language) || (e == null ? void 0 : e.language) || "en").toLowerCase();
   return i.startsWith("zh") ? "zh-Hans" : i.startsWith("es") ? "es" : i.startsWith("de") ? "de" : i.startsWith("it") ? "it" : i.startsWith("fr") ? "fr" : i.startsWith("pt") ? "pt" : i.startsWith("ru") ? "ru" : i.startsWith("pl") ? "pl" : i.startsWith("nl") ? "nl" : (i.startsWith("en"), "en");
 }
-function Dt(t, e) {
+function zt(t, e) {
   var o;
   const i = ((o = e == null ? void 0 : e.locale) == null ? void 0 : o.language) || (e == null ? void 0 : e.language), a = t === "zh-Hans" ? "zh" : t;
-  return i && i.toLowerCase().startsWith(a) ? i : Ct[t];
+  return i && i.toLowerCase().startsWith(a) ? i : Tt[t];
 }
-function At(t, e, i) {
+function Pt(t, e, i) {
   return e === "zh-Hans" ? `第${t}周` : `${i.weekLabel} ${t}`;
 }
 /**
@@ -944,18 +984,18 @@ function At(t, e, i) {
  * Copyright 2019 Google LLC
  * SPDX-License-Identifier: BSD-3-Clause
  */
-const he = globalThis, Le = he.ShadowRoot && (he.ShadyCSS === void 0 || he.ShadyCSS.nativeShadow) && "adoptedStyleSheets" in Document.prototype && "replace" in CSSStyleSheet.prototype, Be = Symbol(), Qe = /* @__PURE__ */ new WeakMap();
-let vt = class {
+const me = globalThis, Be = me.ShadowRoot && (me.ShadyCSS === void 0 || me.ShadyCSS.nativeShadow) && "adoptedStyleSheets" in Document.prototype && "replace" in CSSStyleSheet.prototype, Ie = Symbol(), tt = /* @__PURE__ */ new WeakMap();
+let bt = class {
   constructor(e, i, a) {
-    if (this._$cssResult$ = !0, a !== Be) throw Error("CSSResult is not constructable. Use `unsafeCSS` or `css` instead.");
+    if (this._$cssResult$ = !0, a !== Ie) throw Error("CSSResult is not constructable. Use `unsafeCSS` or `css` instead.");
     this.cssText = e, this.t = i;
   }
   get styleSheet() {
     let e = this.o;
     const i = this.t;
-    if (Le && e === void 0) {
+    if (Be && e === void 0) {
       const a = i !== void 0 && i.length === 1;
-      a && (e = Qe.get(i)), e === void 0 && ((this.o = e = new CSSStyleSheet()).replaceSync(this.cssText), a && Qe.set(i, e));
+      a && (e = tt.get(i)), e === void 0 && ((this.o = e = new CSSStyleSheet()).replaceSync(this.cssText), a && tt.set(i, e));
     }
     return e;
   }
@@ -963,33 +1003,33 @@ let vt = class {
     return this.cssText;
   }
 };
-const zt = (t) => new vt(typeof t == "string" ? t : t + "", void 0, Be), J = (t, ...e) => {
-  const i = t.length === 1 ? t[0] : e.reduce((a, o, r) => a + ((n) => {
-    if (n._$cssResult$ === !0) return n.cssText;
-    if (typeof n == "number") return n;
-    throw Error("Value passed to 'css' function must be a 'css' function result: " + n + ". Use 'unsafeCSS' to pass non-literal values, but take care to ensure page security.");
-  })(o) + t[r + 1], t[0]);
-  return new vt(i, t, Be);
-}, Tt = (t, e) => {
-  if (Le) t.adoptedStyleSheets = e.map((i) => i instanceof CSSStyleSheet ? i : i.styleSheet);
+const Mt = (t) => new bt(typeof t == "string" ? t : t + "", void 0, Ie), ee = (t, ...e) => {
+  const i = t.length === 1 ? t[0] : e.reduce((a, o, n) => a + ((r) => {
+    if (r._$cssResult$ === !0) return r.cssText;
+    if (typeof r == "number") return r;
+    throw Error("Value passed to 'css' function must be a 'css' function result: " + r + ". Use 'unsafeCSS' to pass non-literal values, but take care to ensure page security.");
+  })(o) + t[n + 1], t[0]);
+  return new bt(i, t, Ie);
+}, Nt = (t, e) => {
+  if (Be) t.adoptedStyleSheets = e.map((i) => i instanceof CSSStyleSheet ? i : i.styleSheet);
   else for (const i of e) {
-    const a = document.createElement("style"), o = he.litNonce;
+    const a = document.createElement("style"), o = me.litNonce;
     o !== void 0 && a.setAttribute("nonce", o), a.textContent = i.cssText, t.appendChild(a);
   }
-}, Je = Le ? (t) => t : (t) => t instanceof CSSStyleSheet ? ((e) => {
+}, it = Be ? (t) => t : (t) => t instanceof CSSStyleSheet ? ((e) => {
   let i = "";
   for (const a of e.cssRules) i += a.cssText;
-  return zt(i);
+  return Mt(i);
 })(t) : t;
 /**
  * @license
  * Copyright 2017 Google LLC
  * SPDX-License-Identifier: BSD-3-Clause
  */
-const { is: Pt, defineProperty: Mt, getOwnPropertyDescriptor: Nt, getOwnPropertyNames: Lt, getOwnPropertySymbols: Bt, getPrototypeOf: Ot } = Object, I = globalThis, et = I.trustedTypes, Ht = et ? et.emptyScript : "", ke = I.reactiveElementPolyfillSupport, oe = (t, e) => t, ue = { toAttribute(t, e) {
+const { is: Lt, defineProperty: Ht, getOwnPropertyDescriptor: Ot, getOwnPropertyNames: Bt, getOwnPropertySymbols: It, getPrototypeOf: Rt } = Object, j = globalThis, ot = j.trustedTypes, Ft = ot ? ot.emptyScript : "", Se = j.reactiveElementPolyfillSupport, ae = (t, e) => t, ge = { toAttribute(t, e) {
   switch (e) {
     case Boolean:
-      t = t ? Ht : null;
+      t = t ? Ft : null;
       break;
     case Object:
     case Array:
@@ -1014,44 +1054,44 @@ const { is: Pt, defineProperty: Mt, getOwnPropertyDescriptor: Nt, getOwnProperty
       }
   }
   return i;
-} }, Oe = (t, e) => !Pt(t, e), tt = { attribute: !0, type: String, converter: ue, reflect: !1, useDefault: !1, hasChanged: Oe };
-Symbol.metadata ?? (Symbol.metadata = Symbol("metadata")), I.litPropertyMetadata ?? (I.litPropertyMetadata = /* @__PURE__ */ new WeakMap());
-let Y = class extends HTMLElement {
+} }, Re = (t, e) => !Lt(t, e), at = { attribute: !0, type: String, converter: ge, reflect: !1, useDefault: !1, hasChanged: Re };
+Symbol.metadata ?? (Symbol.metadata = Symbol("metadata")), j.litPropertyMetadata ?? (j.litPropertyMetadata = /* @__PURE__ */ new WeakMap());
+let V = class extends HTMLElement {
   static addInitializer(e) {
     this._$Ei(), (this.l ?? (this.l = [])).push(e);
   }
   static get observedAttributes() {
     return this.finalize(), this._$Eh && [...this._$Eh.keys()];
   }
-  static createProperty(e, i = tt) {
+  static createProperty(e, i = at) {
     if (i.state && (i.attribute = !1), this._$Ei(), this.prototype.hasOwnProperty(e) && ((i = Object.create(i)).wrapped = !0), this.elementProperties.set(e, i), !i.noAccessor) {
       const a = Symbol(), o = this.getPropertyDescriptor(e, a, i);
-      o !== void 0 && Mt(this.prototype, e, o);
+      o !== void 0 && Ht(this.prototype, e, o);
     }
   }
   static getPropertyDescriptor(e, i, a) {
-    const { get: o, set: r } = Nt(this.prototype, e) ?? { get() {
+    const { get: o, set: n } = Ot(this.prototype, e) ?? { get() {
       return this[i];
-    }, set(n) {
-      this[i] = n;
+    }, set(r) {
+      this[i] = r;
     } };
-    return { get: o, set(n) {
+    return { get: o, set(r) {
       const l = o == null ? void 0 : o.call(this);
-      r == null || r.call(this, n), this.requestUpdate(e, l, a);
+      n == null || n.call(this, r), this.requestUpdate(e, l, a);
     }, configurable: !0, enumerable: !0 };
   }
   static getPropertyOptions(e) {
-    return this.elementProperties.get(e) ?? tt;
+    return this.elementProperties.get(e) ?? at;
   }
   static _$Ei() {
-    if (this.hasOwnProperty(oe("elementProperties"))) return;
-    const e = Ot(this);
+    if (this.hasOwnProperty(ae("elementProperties"))) return;
+    const e = Rt(this);
     e.finalize(), e.l !== void 0 && (this.l = [...e.l]), this.elementProperties = new Map(e.elementProperties);
   }
   static finalize() {
-    if (this.hasOwnProperty(oe("finalized"))) return;
-    if (this.finalized = !0, this._$Ei(), this.hasOwnProperty(oe("properties"))) {
-      const i = this.properties, a = [...Lt(i), ...Bt(i)];
+    if (this.hasOwnProperty(ae("finalized"))) return;
+    if (this.finalized = !0, this._$Ei(), this.hasOwnProperty(ae("properties"))) {
+      const i = this.properties, a = [...Bt(i), ...It(i)];
       for (const o of a) this.createProperty(o, i[o]);
     }
     const e = this[Symbol.metadata];
@@ -1070,8 +1110,8 @@ let Y = class extends HTMLElement {
     const i = [];
     if (Array.isArray(e)) {
       const a = new Set(e.flat(1 / 0).reverse());
-      for (const o of a) i.unshift(Je(o));
-    } else e !== void 0 && i.push(Je(e));
+      for (const o of a) i.unshift(it(o));
+    } else e !== void 0 && i.push(it(e));
     return i;
   }
   static _$Eu(e, i) {
@@ -1100,7 +1140,7 @@ let Y = class extends HTMLElement {
   }
   createRenderRoot() {
     const e = this.shadowRoot ?? this.attachShadow(this.constructor.shadowRootOptions);
-    return Tt(e, this.constructor.elementStyles), e;
+    return Nt(e, this.constructor.elementStyles), e;
   }
   connectedCallback() {
     var e;
@@ -1122,34 +1162,34 @@ let Y = class extends HTMLElement {
     this._$AK(e, a);
   }
   _$ET(e, i) {
-    var r;
+    var n;
     const a = this.constructor.elementProperties.get(e), o = this.constructor._$Eu(e, a);
     if (o !== void 0 && a.reflect === !0) {
-      const n = (((r = a.converter) == null ? void 0 : r.toAttribute) !== void 0 ? a.converter : ue).toAttribute(i, a.type);
-      this._$Em = e, n == null ? this.removeAttribute(o) : this.setAttribute(o, n), this._$Em = null;
+      const r = (((n = a.converter) == null ? void 0 : n.toAttribute) !== void 0 ? a.converter : ge).toAttribute(i, a.type);
+      this._$Em = e, r == null ? this.removeAttribute(o) : this.setAttribute(o, r), this._$Em = null;
     }
   }
   _$AK(e, i) {
-    var r, n;
+    var n, r;
     const a = this.constructor, o = a._$Eh.get(e);
     if (o !== void 0 && this._$Em !== o) {
-      const l = a.getPropertyOptions(o), s = typeof l.converter == "function" ? { fromAttribute: l.converter } : ((r = l.converter) == null ? void 0 : r.fromAttribute) !== void 0 ? l.converter : ue;
+      const l = a.getPropertyOptions(o), s = typeof l.converter == "function" ? { fromAttribute: l.converter } : ((n = l.converter) == null ? void 0 : n.fromAttribute) !== void 0 ? l.converter : ge;
       this._$Em = o;
       const d = s.fromAttribute(i, l.type);
-      this[o] = d ?? ((n = this._$Ej) == null ? void 0 : n.get(o)) ?? d, this._$Em = null;
+      this[o] = d ?? ((r = this._$Ej) == null ? void 0 : r.get(o)) ?? d, this._$Em = null;
     }
   }
-  requestUpdate(e, i, a, o = !1, r) {
-    var n;
+  requestUpdate(e, i, a, o = !1, n) {
+    var r;
     if (e !== void 0) {
       const l = this.constructor;
-      if (o === !1 && (r = this[e]), a ?? (a = l.getPropertyOptions(e)), !((a.hasChanged ?? Oe)(r, i) || a.useDefault && a.reflect && r === ((n = this._$Ej) == null ? void 0 : n.get(e)) && !this.hasAttribute(l._$Eu(e, a)))) return;
+      if (o === !1 && (n = this[e]), a ?? (a = l.getPropertyOptions(e)), !((a.hasChanged ?? Re)(n, i) || a.useDefault && a.reflect && n === ((r = this._$Ej) == null ? void 0 : r.get(e)) && !this.hasAttribute(l._$Eu(e, a)))) return;
       this.C(e, i, a);
     }
     this.isUpdatePending === !1 && (this._$ES = this._$EP());
   }
-  C(e, i, { useDefault: a, reflect: o, wrapped: r }, n) {
-    a && !(this._$Ej ?? (this._$Ej = /* @__PURE__ */ new Map())).has(e) && (this._$Ej.set(e, n ?? i ?? this[e]), r !== !0 || n !== void 0) || (this._$AL.has(e) || (this.hasUpdated || a || (i = void 0), this._$AL.set(e, i)), o === !0 && this._$Em !== e && (this._$Eq ?? (this._$Eq = /* @__PURE__ */ new Set())).add(e));
+  C(e, i, { useDefault: a, reflect: o, wrapped: n }, r) {
+    a && !(this._$Ej ?? (this._$Ej = /* @__PURE__ */ new Map())).has(e) && (this._$Ej.set(e, r ?? i ?? this[e]), n !== !0 || r !== void 0) || (this._$AL.has(e) || (this.hasUpdated || a || (i = void 0), this._$AL.set(e, i)), o === !0 && this._$Em !== e && (this._$Eq ?? (this._$Eq = /* @__PURE__ */ new Set())).add(e));
   }
   async _$EP() {
     this.isUpdatePending = !0;
@@ -1169,21 +1209,21 @@ let Y = class extends HTMLElement {
     if (!this.isUpdatePending) return;
     if (!this.hasUpdated) {
       if (this.renderRoot ?? (this.renderRoot = this.createRenderRoot()), this._$Ep) {
-        for (const [r, n] of this._$Ep) this[r] = n;
+        for (const [n, r] of this._$Ep) this[n] = r;
         this._$Ep = void 0;
       }
       const o = this.constructor.elementProperties;
-      if (o.size > 0) for (const [r, n] of o) {
-        const { wrapped: l } = n, s = this[r];
-        l !== !0 || this._$AL.has(r) || s === void 0 || this.C(r, void 0, n, s);
+      if (o.size > 0) for (const [n, r] of o) {
+        const { wrapped: l } = r, s = this[n];
+        l !== !0 || this._$AL.has(n) || s === void 0 || this.C(n, void 0, r, s);
       }
     }
     let e = !1;
     const i = this._$AL;
     try {
       e = this.shouldUpdate(i), e ? (this.willUpdate(i), (a = this._$EO) == null || a.forEach((o) => {
-        var r;
-        return (r = o.hostUpdate) == null ? void 0 : r.call(o);
+        var n;
+        return (n = o.hostUpdate) == null ? void 0 : n.call(o);
       }), this.update(i)) : this._$EM();
     } catch (o) {
       throw e = !1, this._$EM(), o;
@@ -1219,76 +1259,76 @@ let Y = class extends HTMLElement {
   firstUpdated(e) {
   }
 };
-Y.elementStyles = [], Y.shadowRootOptions = { mode: "open" }, Y[oe("elementProperties")] = /* @__PURE__ */ new Map(), Y[oe("finalized")] = /* @__PURE__ */ new Map(), ke == null || ke({ ReactiveElement: Y }), (I.reactiveElementVersions ?? (I.reactiveElementVersions = [])).push("2.1.2");
+V.elementStyles = [], V.shadowRootOptions = { mode: "open" }, V[ae("elementProperties")] = /* @__PURE__ */ new Map(), V[ae("finalized")] = /* @__PURE__ */ new Map(), Se == null || Se({ ReactiveElement: V }), (j.reactiveElementVersions ?? (j.reactiveElementVersions = [])).push("2.1.2");
 /**
  * @license
  * Copyright 2017 Google LLC
  * SPDX-License-Identifier: BSD-3-Clause
  */
-const ae = globalThis, it = (t) => t, me = ae.trustedTypes, ot = me ? me.createPolicy("lit-html", { createHTML: (t) => t }) : void 0, yt = "$lit$", R = `lit$${Math.random().toFixed(9).slice(2)}$`, ft = "?" + R, Ft = `<${ft}>`, K = document, ne = () => K.createComment(""), re = (t) => t === null || typeof t != "object" && typeof t != "function", He = Array.isArray, Rt = (t) => He(t) || typeof (t == null ? void 0 : t[Symbol.iterator]) == "function", Ee = `[ 	
-\f\r]`, ie = /<(?:(!--|\/[^a-zA-Z])|(\/?[a-zA-Z][^>\s]*)|(\/?$))/g, at = /-->/g, nt = />/g, U = RegExp(`>|${Ee}(?:([^\\s"'>=/]+)(${Ee}*=${Ee}*(?:[^ 	
-\f\r"'\`<>=]|("|')|))|$)`, "g"), rt = /'/g, st = /"/g, bt = /^(?:script|style|textarea|title)$/i, It = (t) => (e, ...i) => ({ _$litType$: t, strings: e, values: i }), c = It(1), Z = Symbol.for("lit-noChange"), u = Symbol.for("lit-nothing"), lt = /* @__PURE__ */ new WeakMap(), W = K.createTreeWalker(K, 129);
-function wt(t, e) {
-  if (!He(t) || !t.hasOwnProperty("raw")) throw Error("invalid template strings array");
-  return ot !== void 0 ? ot.createHTML(e) : e;
+const ne = globalThis, nt = (t) => t, ve = ne.trustedTypes, rt = ve ? ve.createPolicy("lit-html", { createHTML: (t) => t }) : void 0, _t = "$lit$", F = `lit$${Math.random().toFixed(9).slice(2)}$`, wt = "?" + F, jt = `<${wt}>`, Y = document, re = () => Y.createComment(""), se = (t) => t === null || typeof t != "object" && typeof t != "function", Fe = Array.isArray, Ut = (t) => Fe(t) || typeof (t == null ? void 0 : t[Symbol.iterator]) == "function", Ce = `[ 	
+\f\r]`, oe = /<(?:(!--|\/[^a-zA-Z])|(\/?[a-zA-Z][^>\s]*)|(\/?$))/g, st = /-->/g, lt = />/g, W = RegExp(`>|${Ce}(?:([^\\s"'>=/]+)(${Ce}*=${Ce}*(?:[^ 	
+\f\r"'\`<>=]|("|')|))|$)`, "g"), ct = /'/g, dt = /"/g, xt = /^(?:script|style|textarea|title)$/i, Wt = (t) => (e, ...i) => ({ _$litType$: t, strings: e, values: i }), c = Wt(1), Z = Symbol.for("lit-noChange"), u = Symbol.for("lit-nothing"), pt = /* @__PURE__ */ new WeakMap(), G = Y.createTreeWalker(Y, 129);
+function $t(t, e) {
+  if (!Fe(t) || !t.hasOwnProperty("raw")) throw Error("invalid template strings array");
+  return rt !== void 0 ? rt.createHTML(e) : e;
 }
-const jt = (t, e) => {
+const Gt = (t, e) => {
   const i = t.length - 1, a = [];
-  let o, r = e === 2 ? "<svg>" : e === 3 ? "<math>" : "", n = ie;
+  let o, n = e === 2 ? "<svg>" : e === 3 ? "<math>" : "", r = oe;
   for (let l = 0; l < i; l++) {
     const s = t[l];
-    let d, p, h = -1, g = 0;
-    for (; g < s.length && (n.lastIndex = g, p = n.exec(s), p !== null); ) g = n.lastIndex, n === ie ? p[1] === "!--" ? n = at : p[1] !== void 0 ? n = nt : p[2] !== void 0 ? (bt.test(p[2]) && (o = RegExp("</" + p[2], "g")), n = U) : p[3] !== void 0 && (n = U) : n === U ? p[0] === ">" ? (n = o ?? ie, h = -1) : p[1] === void 0 ? h = -2 : (h = n.lastIndex - p[2].length, d = p[1], n = p[3] === void 0 ? U : p[3] === '"' ? st : rt) : n === st || n === rt ? n = U : n === at || n === nt ? n = ie : (n = U, o = void 0);
-    const v = n === U && t[l + 1].startsWith("/>") ? " " : "";
-    r += n === ie ? s + Ft : h >= 0 ? (a.push(d), s.slice(0, h) + yt + s.slice(h) + R + v) : s + R + (h === -2 ? l : v);
+    let d, p, h = -1, v = 0;
+    for (; v < s.length && (r.lastIndex = v, p = r.exec(s), p !== null); ) v = r.lastIndex, r === oe ? p[1] === "!--" ? r = st : p[1] !== void 0 ? r = lt : p[2] !== void 0 ? (xt.test(p[2]) && (o = RegExp("</" + p[2], "g")), r = W) : p[3] !== void 0 && (r = W) : r === W ? p[0] === ">" ? (r = o ?? oe, h = -1) : p[1] === void 0 ? h = -2 : (h = r.lastIndex - p[2].length, d = p[1], r = p[3] === void 0 ? W : p[3] === '"' ? dt : ct) : r === dt || r === ct ? r = W : r === st || r === lt ? r = oe : (r = W, o = void 0);
+    const g = r === W && t[l + 1].startsWith("/>") ? " " : "";
+    n += r === oe ? s + jt : h >= 0 ? (a.push(d), s.slice(0, h) + _t + s.slice(h) + F + g) : s + F + (h === -2 ? l : g);
   }
-  return [wt(t, r + (t[i] || "<?>") + (e === 2 ? "</svg>" : e === 3 ? "</math>" : "")), a];
+  return [$t(t, n + (t[i] || "<?>") + (e === 2 ? "</svg>" : e === 3 ? "</math>" : "")), a];
 };
-class se {
+class le {
   constructor({ strings: e, _$litType$: i }, a) {
     let o;
     this.parts = [];
-    let r = 0, n = 0;
-    const l = e.length - 1, s = this.parts, [d, p] = jt(e, i);
-    if (this.el = se.createElement(d, a), W.currentNode = this.el.content, i === 2 || i === 3) {
+    let n = 0, r = 0;
+    const l = e.length - 1, s = this.parts, [d, p] = Gt(e, i);
+    if (this.el = le.createElement(d, a), G.currentNode = this.el.content, i === 2 || i === 3) {
       const h = this.el.content.firstChild;
       h.replaceWith(...h.childNodes);
     }
-    for (; (o = W.nextNode()) !== null && s.length < l; ) {
+    for (; (o = G.nextNode()) !== null && s.length < l; ) {
       if (o.nodeType === 1) {
-        if (o.hasAttributes()) for (const h of o.getAttributeNames()) if (h.endsWith(yt)) {
-          const g = p[n++], v = o.getAttribute(h).split(R), m = /([.?@])?(.*)/.exec(g);
-          s.push({ type: 1, index: r, name: m[2], strings: v, ctor: m[1] === "." ? Wt : m[1] === "?" ? Gt : m[1] === "@" ? Kt : be }), o.removeAttribute(h);
-        } else h.startsWith(R) && (s.push({ type: 6, index: r }), o.removeAttribute(h));
-        if (bt.test(o.tagName)) {
-          const h = o.textContent.split(R), g = h.length - 1;
-          if (g > 0) {
-            o.textContent = me ? me.emptyScript : "";
-            for (let v = 0; v < g; v++) o.append(h[v], ne()), W.nextNode(), s.push({ type: 2, index: ++r });
-            o.append(h[g], ne());
+        if (o.hasAttributes()) for (const h of o.getAttributeNames()) if (h.endsWith(_t)) {
+          const v = p[r++], g = o.getAttribute(h).split(F), m = /([.?@])?(.*)/.exec(v);
+          s.push({ type: 1, index: n, name: m[2], strings: g, ctor: m[1] === "." ? Yt : m[1] === "?" ? Vt : m[1] === "@" ? qt : we }), o.removeAttribute(h);
+        } else h.startsWith(F) && (s.push({ type: 6, index: n }), o.removeAttribute(h));
+        if (xt.test(o.tagName)) {
+          const h = o.textContent.split(F), v = h.length - 1;
+          if (v > 0) {
+            o.textContent = ve ? ve.emptyScript : "";
+            for (let g = 0; g < v; g++) o.append(h[g], re()), G.nextNode(), s.push({ type: 2, index: ++n });
+            o.append(h[v], re());
           }
         }
-      } else if (o.nodeType === 8) if (o.data === ft) s.push({ type: 2, index: r });
+      } else if (o.nodeType === 8) if (o.data === wt) s.push({ type: 2, index: n });
       else {
         let h = -1;
-        for (; (h = o.data.indexOf(R, h + 1)) !== -1; ) s.push({ type: 7, index: r }), h += R.length - 1;
+        for (; (h = o.data.indexOf(F, h + 1)) !== -1; ) s.push({ type: 7, index: n }), h += F.length - 1;
       }
-      r++;
+      n++;
     }
   }
   static createElement(e, i) {
-    const a = K.createElement("template");
+    const a = Y.createElement("template");
     return a.innerHTML = e, a;
   }
 }
-function X(t, e, i = t, a) {
-  var n, l;
+function Q(t, e, i = t, a) {
+  var r, l;
   if (e === Z) return e;
-  let o = a !== void 0 ? (n = i._$Co) == null ? void 0 : n[a] : i._$Cl;
-  const r = re(e) ? void 0 : e._$litDirective$;
-  return (o == null ? void 0 : o.constructor) !== r && ((l = o == null ? void 0 : o._$AO) == null || l.call(o, !1), r === void 0 ? o = void 0 : (o = new r(t), o._$AT(t, i, a)), a !== void 0 ? (i._$Co ?? (i._$Co = []))[a] = o : i._$Cl = o), o !== void 0 && (e = X(t, o._$AS(t, e.values), o, a)), e;
+  let o = a !== void 0 ? (r = i._$Co) == null ? void 0 : r[a] : i._$Cl;
+  const n = se(e) ? void 0 : e._$litDirective$;
+  return (o == null ? void 0 : o.constructor) !== n && ((l = o == null ? void 0 : o._$AO) == null || l.call(o, !1), n === void 0 ? o = void 0 : (o = new n(t), o._$AT(t, i, a)), a !== void 0 ? (i._$Co ?? (i._$Co = []))[a] = o : i._$Cl = o), o !== void 0 && (e = Q(t, o._$AS(t, e.values), o, a)), e;
 }
-class Ut {
+class Kt {
   constructor(e, i) {
     this._$AV = [], this._$AN = void 0, this._$AD = e, this._$AM = i;
   }
@@ -1299,24 +1339,24 @@ class Ut {
     return this._$AM._$AU;
   }
   u(e) {
-    const { el: { content: i }, parts: a } = this._$AD, o = ((e == null ? void 0 : e.creationScope) ?? K).importNode(i, !0);
-    W.currentNode = o;
-    let r = W.nextNode(), n = 0, l = 0, s = a[0];
+    const { el: { content: i }, parts: a } = this._$AD, o = ((e == null ? void 0 : e.creationScope) ?? Y).importNode(i, !0);
+    G.currentNode = o;
+    let n = G.nextNode(), r = 0, l = 0, s = a[0];
     for (; s !== void 0; ) {
-      if (n === s.index) {
+      if (r === s.index) {
         let d;
-        s.type === 2 ? d = new pe(r, r.nextSibling, this, e) : s.type === 1 ? d = new s.ctor(r, s.name, s.strings, this, e) : s.type === 6 && (d = new Yt(r, this, e)), this._$AV.push(d), s = a[++l];
+        s.type === 2 ? d = new he(n, n.nextSibling, this, e) : s.type === 1 ? d = new s.ctor(n, s.name, s.strings, this, e) : s.type === 6 && (d = new Xt(n, this, e)), this._$AV.push(d), s = a[++l];
       }
-      n !== (s == null ? void 0 : s.index) && (r = W.nextNode(), n++);
+      r !== (s == null ? void 0 : s.index) && (n = G.nextNode(), r++);
     }
-    return W.currentNode = K, o;
+    return G.currentNode = Y, o;
   }
   p(e) {
     let i = 0;
     for (const a of this._$AV) a !== void 0 && (a.strings !== void 0 ? (a._$AI(e, a, i), i += a.strings.length - 2) : a._$AI(e[i])), i++;
   }
 }
-class pe {
+class he {
   get _$AU() {
     var e;
     return ((e = this._$AM) == null ? void 0 : e._$AU) ?? this._$Cv;
@@ -1336,7 +1376,7 @@ class pe {
     return this._$AB;
   }
   _$AI(e, i = this) {
-    e = X(this, e, i), re(e) ? e === u || e == null || e === "" ? (this._$AH !== u && this._$AR(), this._$AH = u) : e !== this._$AH && e !== Z && this._(e) : e._$litType$ !== void 0 ? this.$(e) : e.nodeType !== void 0 ? this.T(e) : Rt(e) ? this.k(e) : this._(e);
+    e = Q(this, e, i), se(e) ? e === u || e == null || e === "" ? (this._$AH !== u && this._$AR(), this._$AH = u) : e !== this._$AH && e !== Z && this._(e) : e._$litType$ !== void 0 ? this.$(e) : e.nodeType !== void 0 ? this.T(e) : Ut(e) ? this.k(e) : this._(e);
   }
   O(e) {
     return this._$AA.parentNode.insertBefore(e, this._$AB);
@@ -1345,33 +1385,33 @@ class pe {
     this._$AH !== e && (this._$AR(), this._$AH = this.O(e));
   }
   _(e) {
-    this._$AH !== u && re(this._$AH) ? this._$AA.nextSibling.data = e : this.T(K.createTextNode(e)), this._$AH = e;
+    this._$AH !== u && se(this._$AH) ? this._$AA.nextSibling.data = e : this.T(Y.createTextNode(e)), this._$AH = e;
   }
   $(e) {
-    var r;
-    const { values: i, _$litType$: a } = e, o = typeof a == "number" ? this._$AC(e) : (a.el === void 0 && (a.el = se.createElement(wt(a.h, a.h[0]), this.options)), a);
-    if (((r = this._$AH) == null ? void 0 : r._$AD) === o) this._$AH.p(i);
+    var n;
+    const { values: i, _$litType$: a } = e, o = typeof a == "number" ? this._$AC(e) : (a.el === void 0 && (a.el = le.createElement($t(a.h, a.h[0]), this.options)), a);
+    if (((n = this._$AH) == null ? void 0 : n._$AD) === o) this._$AH.p(i);
     else {
-      const n = new Ut(o, this), l = n.u(this.options);
-      n.p(i), this.T(l), this._$AH = n;
+      const r = new Kt(o, this), l = r.u(this.options);
+      r.p(i), this.T(l), this._$AH = r;
     }
   }
   _$AC(e) {
-    let i = lt.get(e.strings);
-    return i === void 0 && lt.set(e.strings, i = new se(e)), i;
+    let i = pt.get(e.strings);
+    return i === void 0 && pt.set(e.strings, i = new le(e)), i;
   }
   k(e) {
-    He(this._$AH) || (this._$AH = [], this._$AR());
+    Fe(this._$AH) || (this._$AH = [], this._$AR());
     const i = this._$AH;
     let a, o = 0;
-    for (const r of e) o === i.length ? i.push(a = new pe(this.O(ne()), this.O(ne()), this, this.options)) : a = i[o], a._$AI(r), o++;
+    for (const n of e) o === i.length ? i.push(a = new he(this.O(re()), this.O(re()), this, this.options)) : a = i[o], a._$AI(n), o++;
     o < i.length && (this._$AR(a && a._$AB.nextSibling, o), i.length = o);
   }
   _$AR(e = this._$AA.nextSibling, i) {
     var a;
     for ((a = this._$AP) == null ? void 0 : a.call(this, !1, !0, i); e !== this._$AB; ) {
-      const o = it(e).nextSibling;
-      it(e).remove(), e = o;
+      const o = nt(e).nextSibling;
+      nt(e).remove(), e = o;
     }
   }
   setConnected(e) {
@@ -1379,32 +1419,32 @@ class pe {
     this._$AM === void 0 && (this._$Cv = e, (i = this._$AP) == null || i.call(this, e));
   }
 }
-class be {
+class we {
   get tagName() {
     return this.element.tagName;
   }
   get _$AU() {
     return this._$AM._$AU;
   }
-  constructor(e, i, a, o, r) {
-    this.type = 1, this._$AH = u, this._$AN = void 0, this.element = e, this.name = i, this._$AM = o, this.options = r, a.length > 2 || a[0] !== "" || a[1] !== "" ? (this._$AH = Array(a.length - 1).fill(new String()), this.strings = a) : this._$AH = u;
+  constructor(e, i, a, o, n) {
+    this.type = 1, this._$AH = u, this._$AN = void 0, this.element = e, this.name = i, this._$AM = o, this.options = n, a.length > 2 || a[0] !== "" || a[1] !== "" ? (this._$AH = Array(a.length - 1).fill(new String()), this.strings = a) : this._$AH = u;
   }
   _$AI(e, i = this, a, o) {
-    const r = this.strings;
-    let n = !1;
-    if (r === void 0) e = X(this, e, i, 0), n = !re(e) || e !== this._$AH && e !== Z, n && (this._$AH = e);
+    const n = this.strings;
+    let r = !1;
+    if (n === void 0) e = Q(this, e, i, 0), r = !se(e) || e !== this._$AH && e !== Z, r && (this._$AH = e);
     else {
       const l = e;
       let s, d;
-      for (e = r[0], s = 0; s < r.length - 1; s++) d = X(this, l[a + s], i, s), d === Z && (d = this._$AH[s]), n || (n = !re(d) || d !== this._$AH[s]), d === u ? e = u : e !== u && (e += (d ?? "") + r[s + 1]), this._$AH[s] = d;
+      for (e = n[0], s = 0; s < n.length - 1; s++) d = Q(this, l[a + s], i, s), d === Z && (d = this._$AH[s]), r || (r = !se(d) || d !== this._$AH[s]), d === u ? e = u : e !== u && (e += (d ?? "") + n[s + 1]), this._$AH[s] = d;
     }
-    n && !o && this.j(e);
+    r && !o && this.j(e);
   }
   j(e) {
     e === u ? this.element.removeAttribute(this.name) : this.element.setAttribute(this.name, e ?? "");
   }
 }
-class Wt extends be {
+class Yt extends we {
   constructor() {
     super(...arguments), this.type = 3;
   }
@@ -1412,7 +1452,7 @@ class Wt extends be {
     this.element[this.name] = e === u ? void 0 : e;
   }
 }
-class Gt extends be {
+class Vt extends we {
   constructor() {
     super(...arguments), this.type = 4;
   }
@@ -1420,21 +1460,21 @@ class Gt extends be {
     this.element.toggleAttribute(this.name, !!e && e !== u);
   }
 }
-class Kt extends be {
-  constructor(e, i, a, o, r) {
-    super(e, i, a, o, r), this.type = 5;
+class qt extends we {
+  constructor(e, i, a, o, n) {
+    super(e, i, a, o, n), this.type = 5;
   }
   _$AI(e, i = this) {
-    if ((e = X(this, e, i, 0) ?? u) === Z) return;
-    const a = this._$AH, o = e === u && a !== u || e.capture !== a.capture || e.once !== a.once || e.passive !== a.passive, r = e !== u && (a === u || o);
-    o && this.element.removeEventListener(this.name, this, a), r && this.element.addEventListener(this.name, this, e), this._$AH = e;
+    if ((e = Q(this, e, i, 0) ?? u) === Z) return;
+    const a = this._$AH, o = e === u && a !== u || e.capture !== a.capture || e.once !== a.once || e.passive !== a.passive, n = e !== u && (a === u || o);
+    o && this.element.removeEventListener(this.name, this, a), n && this.element.addEventListener(this.name, this, e), this._$AH = e;
   }
   handleEvent(e) {
     var i;
     typeof this._$AH == "function" ? this._$AH.call(((i = this.options) == null ? void 0 : i.host) ?? this.element, e) : this._$AH.handleEvent(e);
   }
 }
-class Yt {
+class Xt {
   constructor(e, i, a) {
     this.element = e, this.type = 6, this._$AN = void 0, this._$AM = i, this.options = a;
   }
@@ -1442,17 +1482,17 @@ class Yt {
     return this._$AM._$AU;
   }
   _$AI(e) {
-    X(this, e);
+    Q(this, e);
   }
 }
-const Se = ae.litHtmlPolyfillSupport;
-Se == null || Se(se, pe), (ae.litHtmlVersions ?? (ae.litHtmlVersions = [])).push("3.3.3");
-const Vt = (t, e, i) => {
+const De = ne.litHtmlPolyfillSupport;
+De == null || De(le, he), (ne.litHtmlVersions ?? (ne.litHtmlVersions = [])).push("3.3.3");
+const Zt = (t, e, i) => {
   const a = (i == null ? void 0 : i.renderBefore) ?? e;
   let o = a._$litPart$;
   if (o === void 0) {
-    const r = (i == null ? void 0 : i.renderBefore) ?? null;
-    a._$litPart$ = o = new pe(e.insertBefore(ne(), r), r, void 0, i ?? {});
+    const n = (i == null ? void 0 : i.renderBefore) ?? null;
+    a._$litPart$ = o = new he(e.insertBefore(re(), n), n, void 0, i ?? {});
   }
   return o._$AI(t), o;
 };
@@ -1461,8 +1501,8 @@ const Vt = (t, e, i) => {
  * Copyright 2017 Google LLC
  * SPDX-License-Identifier: BSD-3-Clause
  */
-const G = globalThis;
-class j extends Y {
+const K = globalThis;
+class U extends V {
   constructor() {
     super(...arguments), this.renderOptions = { host: this }, this._$Do = void 0;
   }
@@ -1473,7 +1513,7 @@ class j extends Y {
   }
   update(e) {
     const i = this.render();
-    this.hasUpdated || (this.renderOptions.isConnected = this.isConnected), super.update(e), this._$Do = Vt(i, this.renderRoot, this.renderOptions);
+    this.hasUpdated || (this.renderOptions.isConnected = this.isConnected), super.update(e), this._$Do = Zt(i, this.renderRoot, this.renderOptions);
   }
   connectedCallback() {
     var e;
@@ -1487,17 +1527,17 @@ class j extends Y {
     return Z;
   }
 }
-var ht;
-j._$litElement$ = !0, j.finalized = !0, (ht = G.litElementHydrateSupport) == null || ht.call(G, { LitElement: j });
-const Ce = G.litElementPolyfillSupport;
-Ce == null || Ce({ LitElement: j });
-(G.litElementVersions ?? (G.litElementVersions = [])).push("4.2.2");
+var gt;
+U._$litElement$ = !0, U.finalized = !0, (gt = K.litElementHydrateSupport) == null || gt.call(K, { LitElement: U });
+const Ae = K.litElementPolyfillSupport;
+Ae == null || Ae({ LitElement: U });
+(K.litElementVersions ?? (K.litElementVersions = [])).push("4.2.2");
 /**
  * @license
  * Copyright 2017 Google LLC
  * SPDX-License-Identifier: BSD-3-Clause
  */
-const ee = (t) => (e, i) => {
+const te = (t) => (e, i) => {
   i !== void 0 ? i.addInitializer(() => {
     customElements.define(t, e);
   }) : customElements.define(t, e);
@@ -1507,31 +1547,31 @@ const ee = (t) => (e, i) => {
  * Copyright 2017 Google LLC
  * SPDX-License-Identifier: BSD-3-Clause
  */
-const qt = { attribute: !0, type: String, converter: ue, reflect: !1, hasChanged: Oe }, Zt = (t = qt, e, i) => {
+const Qt = { attribute: !0, type: String, converter: ge, reflect: !1, hasChanged: Re }, Jt = (t = Qt, e, i) => {
   const { kind: a, metadata: o } = i;
-  let r = globalThis.litPropertyMetadata.get(o);
-  if (r === void 0 && globalThis.litPropertyMetadata.set(o, r = /* @__PURE__ */ new Map()), a === "setter" && ((t = Object.create(t)).wrapped = !0), r.set(i.name, t), a === "accessor") {
-    const { name: n } = i;
+  let n = globalThis.litPropertyMetadata.get(o);
+  if (n === void 0 && globalThis.litPropertyMetadata.set(o, n = /* @__PURE__ */ new Map()), a === "setter" && ((t = Object.create(t)).wrapped = !0), n.set(i.name, t), a === "accessor") {
+    const { name: r } = i;
     return { set(l) {
       const s = e.get.call(this);
-      e.set.call(this, l), this.requestUpdate(n, s, t, !0, l);
+      e.set.call(this, l), this.requestUpdate(r, s, t, !0, l);
     }, init(l) {
-      return l !== void 0 && this.C(n, void 0, t, l), l;
+      return l !== void 0 && this.C(r, void 0, t, l), l;
     } };
   }
   if (a === "setter") {
-    const { name: n } = i;
+    const { name: r } = i;
     return function(l) {
-      const s = this[n];
-      e.call(this, l), this.requestUpdate(n, s, t, !0, l);
+      const s = this[r];
+      e.call(this, l), this.requestUpdate(r, s, t, !0, l);
     };
   }
   throw Error("Unsupported decorator location: " + a);
 };
 function b(t) {
-  return (e, i) => typeof i == "object" ? Zt(t, e, i) : ((a, o, r) => {
-    const n = o.hasOwnProperty(r);
-    return o.constructor.createProperty(r, a), n ? Object.getOwnPropertyDescriptor(o, r) : void 0;
+  return (e, i) => typeof i == "object" ? Jt(t, e, i) : ((a, o, n) => {
+    const r = o.hasOwnProperty(n);
+    return o.constructor.createProperty(n, a), r ? Object.getOwnPropertyDescriptor(o, n) : void 0;
   })(t, e, i);
 }
 /**
@@ -1542,25 +1582,25 @@ function b(t) {
 function A(t) {
   return b({ ...t, state: !0, attribute: !1 });
 }
-function ge(t, e = 0.16) {
+function ye(t, e = 0.16) {
   const i = (t || "").trim(), a = /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(i);
   if (a) {
-    let n = a[1];
-    n.length === 3 && (n = n.split("").map((p) => p + p).join(""));
-    const l = parseInt(n.slice(0, 2), 16), s = parseInt(n.slice(2, 4), 16), d = parseInt(n.slice(4, 6), 16);
+    let r = a[1];
+    r.length === 3 && (r = r.split("").map((p) => p + p).join(""));
+    const l = parseInt(r.slice(0, 2), 16), s = parseInt(r.slice(2, 4), 16), d = parseInt(r.slice(4, 6), 16);
     return `rgba(${l}, ${s}, ${d}, ${e})`;
   }
   const o = /^rgb\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*\)$/i.exec(i);
   if (o)
     return `rgba(${o[1]}, ${o[2]}, ${o[3]}, ${e})`;
-  const r = Math.round(e * 100);
-  return `color-mix(in srgb, ${i || "#1a73e8"} ${r}%, transparent)`;
+  const n = Math.round(e * 100);
+  return `color-mix(in srgb, ${i || "#1a73e8"} ${n}%, transparent)`;
 }
-function Xt(t) {
+function ei(t) {
   var p;
-  const e = !!t.transparent, i = typeof t.background_opacity == "number" && !Number.isNaN(t.background_opacity) ? Math.max(0, Math.min(100, t.background_opacity)) : e ? 0 : 100, a = e || i === 0, o = !a && i < 100, r = (p = t.background_color) == null ? void 0 : p.trim(), n = typeof t.border_radius == "number" && !Number.isNaN(t.border_radius) ? Math.max(0, t.border_radius) : 24, l = typeof t.backdrop_blur == "number" && !Number.isNaN(t.backdrop_blur) ? Math.max(0, t.backdrop_blur) : o ? 12 : 0, s = [
-    `border-radius: ${n}px`,
-    `--ha-card-border-radius: ${n}px`
+  const e = !!t.transparent, i = typeof t.background_opacity == "number" && !Number.isNaN(t.background_opacity) ? Math.max(0, Math.min(100, t.background_opacity)) : e ? 0 : 100, a = e || i === 0, o = !a && i < 100, n = (p = t.background_color) == null ? void 0 : p.trim(), r = typeof t.border_radius == "number" && !Number.isNaN(t.border_radius) ? Math.max(0, t.border_radius) : 24, l = typeof t.backdrop_blur == "number" && !Number.isNaN(t.backdrop_blur) ? Math.max(0, t.backdrop_blur) : o ? 12 : 0, s = [
+    `border-radius: ${r}px`,
+    `--ha-card-border-radius: ${r}px`
   ];
   if (a)
     s.push(
@@ -1573,9 +1613,9 @@ function Xt(t) {
     );
   else {
     if (o) {
-      const h = r || "var(--ha-card-background, var(--card-background-color, #1c1d21))";
+      const h = n || "var(--ha-card-background, var(--card-background-color, #1c1d21))";
       s.push(`background: color-mix(in srgb, ${h} ${i}%, transparent)`);
-    } else r && s.push(`background: ${r}`);
+    } else n && s.push(`background: ${n}`);
     l > 0 && s.push(
       `backdrop-filter: blur(${l}px)`,
       `-webkit-backdrop-filter: blur(${l}px)`
@@ -1591,7 +1631,7 @@ function Xt(t) {
     style: s.join("; ")
   };
 }
-const we = J`
+const xe = ee`
   :host {
     display: block;
     height: 100%;
@@ -1964,98 +2004,98 @@ const we = J`
     }
   }
 `;
-function x(t) {
+function w(t) {
   return new Date(t.getFullYear(), t.getMonth(), t.getDate(), 0, 0, 0, 0);
 }
-function xe(t) {
+function $e(t) {
   return new Date(t.getFullYear(), t.getMonth(), t.getDate() + 1, 0, 0, 0, 0);
 }
-function O(t, e) {
+function B(t, e) {
   return new Date(t.getFullYear(), t.getMonth(), t.getDate() + e, 0, 0, 0, 0);
 }
-function ct(t, e) {
+function ht(t, e) {
   return new Date(t.getFullYear(), t.getMonth() + e, 1, 0, 0, 0, 0);
 }
 function D(t, e) {
   return t.getFullYear() === e.getFullYear() && t.getMonth() === e.getMonth() && t.getDate() === e.getDate();
 }
-function dt(t) {
+function ut(t) {
   const e = /^(\d{4})-(\d{2})-(\d{2})/.exec(t);
   if (!e)
     return new Date(t);
   const i = Number(e[1]), a = Number(e[2]) - 1, o = Number(e[3]);
   return new Date(i, a, o, 0, 0, 0, 0);
 }
-function xt(t) {
+function kt(t) {
   const e = new Date(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())), i = e.getUTCDay() || 7;
   e.setUTCDate(e.getUTCDate() + 4 - i);
   const a = new Date(Date.UTC(e.getUTCFullYear(), 0, 1));
   return Math.ceil(((e.getTime() - a.getTime()) / 864e5 + 1) / 7);
 }
-function Qt(t, e, i) {
-  const a = (i % 7 + 7) % 7, o = new Date(t, e, 1, 0, 0, 0, 0), r = new Date(t, e + 1, 0, 0, 0, 0, 0), n = (o.getDay() - a + 7) % 7, l = O(o, -n), s = (a + 6 - r.getDay() + 7) % 7, d = n + r.getDate() + s, p = x(/* @__PURE__ */ new Date()), h = [];
-  for (let g = 0; g < d; g++) {
-    const v = O(l, g);
+function ti(t, e, i) {
+  const a = (i % 7 + 7) % 7, o = new Date(t, e, 1, 0, 0, 0, 0), n = new Date(t, e + 1, 0, 0, 0, 0, 0), r = (o.getDay() - a + 7) % 7, l = B(o, -r), s = (a + 6 - n.getDay() + 7) % 7, d = r + n.getDate() + s, p = w(/* @__PURE__ */ new Date()), h = [];
+  for (let v = 0; v < d; v++) {
+    const g = B(l, v);
     h.push({
-      date: v,
-      isCurrentMonth: v.getMonth() === e && v.getFullYear() === t,
-      isToday: D(v, p),
-      weekNumber: xt(v)
+      date: g,
+      isCurrentMonth: g.getMonth() === e && g.getFullYear() === t,
+      isToday: D(g, p),
+      weekNumber: kt(g)
     });
   }
   return h;
 }
-function Jt(t, e) {
-  const i = (t % 7 + 7) % 7, a = new Date(2026, 10, 1), o = new Intl.DateTimeFormat(e, { weekday: "short" }), r = [];
-  for (let n = 0; n < 7; n++) {
-    const l = (i + n) % 7, s = O(a, l);
-    r.push(q(o.format(s).replace(/\.$/, "")));
+function ii(t, e) {
+  const i = (t % 7 + 7) % 7, a = new Date(2026, 10, 1), o = new Intl.DateTimeFormat(e, { weekday: "short" }), n = [];
+  for (let r = 0; r < 7; r++) {
+    const l = (i + r) % 7, s = B(a, l);
+    n.push(X(o.format(s).replace(/\.$/, "")));
   }
-  return r;
+  return n;
 }
-function ei(t, e, i) {
-  const a = t.start.getTime(), o = t.end.getTime(), r = e.getTime(), n = i.getTime();
-  return o <= a ? a >= r && a < n : a < n && o > r;
+function oi(t, e, i) {
+  const a = t.start.getTime(), o = t.end.getTime(), n = e.getTime(), r = i.getTime();
+  return o <= a ? a >= n && a < r : a < r && o > n;
 }
-function ve(t, e = /* @__PURE__ */ new Date()) {
-  return t.allDay ? x(e).getTime() >= x(t.end).getTime() : e.getTime() >= t.end.getTime();
+function fe(t, e = /* @__PURE__ */ new Date()) {
+  return t.allDay ? w(e).getTime() >= w(t.end).getTime() : e.getTime() >= t.end.getTime();
 }
-function _t(t, e = {}) {
-  const i = e.showAllDay !== !1, a = e.allDayPosition === "bottom" ? "bottom" : "top", o = e.showCompleted !== !1, r = e.now || /* @__PURE__ */ new Date();
-  return t.filter((n) => !(!i && n.allDay || !o && ve(n, r))).sort((n, l) => n.allDay !== l.allDay ? a === "bottom" ? n.allDay ? 1 : -1 : n.allDay ? -1 : 1 : n.start.getTime() - l.start.getTime());
+function Et(t, e = {}) {
+  const i = e.showAllDay !== !1, a = e.allDayPosition === "bottom" ? "bottom" : "top", o = e.showCompleted !== !1, n = e.now || /* @__PURE__ */ new Date();
+  return t.filter((r) => !(!i && r.allDay || !o && fe(r, n))).sort((r, l) => r.allDay !== l.allDay ? a === "bottom" ? r.allDay ? 1 : -1 : r.allDay ? -1 : 1 : r.start.getTime() - l.start.getTime());
 }
-function V(t, e, i) {
-  const a = x(e), o = xe(e), r = t.filter((n) => ei(n, a, o));
-  return _t(r, i);
+function q(t, e, i) {
+  const a = w(e), o = $e(e), n = t.filter((r) => oi(r, a, o));
+  return Et(n, i);
 }
-function ye(t, e) {
+function be(t, e) {
   return new Intl.DateTimeFormat(e, {
     hour: "2-digit",
     minute: "2-digit",
     hour12: !1
   }).format(t);
 }
-function B(t) {
+function H(t) {
   const e = t.getHours(), i = String(t.getMinutes()).padStart(2, "0");
   return `${e}:${i}`;
 }
-function ti(t, e) {
+function ai(t, e) {
   const i = new Intl.DateTimeFormat(e, {
     month: "long",
     year: "numeric"
   }).format(t);
-  return q(i);
+  return X(i);
 }
-function Fe(t, e) {
+function je(t, e) {
   const i = new Intl.DateTimeFormat(e, {
     weekday: "long",
     day: "numeric",
     month: "long",
     year: "numeric"
   }).format(t);
-  return q(i);
+  return X(i);
 }
-const $t = {
+const St = {
   es: "a",
   "zh-Hans": "-",
   de: "bis",
@@ -2067,15 +2107,15 @@ const $t = {
   pl: "do",
   nl: "tot"
 };
-function ii(t, e, i) {
+function ni(t, e, i) {
   if (t.allDay)
     return i;
-  const a = $t[e] || "to";
-  return `${B(t.start)} ${a} ${B(t.end)}`;
+  const a = St[e] || "to";
+  return `${H(t.start)} ${a} ${H(t.end)}`;
 }
-function oi(t, e, i, a) {
+function ri(t, e, i, a) {
   if (t.allDay) {
-    const d = x(t.start), p = O(x(t.end), -1), h = new Intl.DateTimeFormat(e, {
+    const d = w(t.start), p = B(w(t.end), -1), h = new Intl.DateTimeFormat(e, {
       weekday: "short",
       day: "numeric",
       month: "short",
@@ -2083,20 +2123,20 @@ function oi(t, e, i, a) {
     });
     return p.getTime() > d.getTime() ? `${h.format(d)} – ${h.format(p)} (${a})` : `${h.format(d)} · ${a}`;
   }
-  const o = D(t.start, t.end), r = new Intl.DateTimeFormat(e, {
+  const o = D(t.start, t.end), n = new Intl.DateTimeFormat(e, {
     weekday: "short",
     day: "numeric",
     month: "short"
-  }), n = ye(t.start, e), l = ye(t.end, e);
+  }), r = be(t.start, e), l = be(t.end, e);
   if (o)
-    return `${q(r.format(t.start))}, ${n} – ${l}`;
-  const s = $t[i] || "to";
-  return `${q(r.format(t.start))} ${n} ${s} ${q(r.format(t.end))} ${l}`;
+    return `${X(n.format(t.start))}, ${r} – ${l}`;
+  const s = St[i] || "to";
+  return `${X(n.format(t.start))} ${r} ${s} ${X(n.format(t.end))} ${l}`;
 }
-function q(t) {
+function X(t) {
   return t && t.charAt(0).toUpperCase() + t.slice(1);
 }
-function De(t, e) {
+function Te(t, e) {
   const i = Math.max(1, Math.round(t / 6e4));
   if (i >= 45) {
     const a = Math.max(1, Math.round(i / 60));
@@ -2104,9 +2144,9 @@ function De(t, e) {
   }
   return `${i} ${e.minutesRemaining}`;
 }
-function Re(t, e, i) {
+function Ue(t, e, i) {
   if (t.allDay) {
-    const p = x(e).getTime(), h = x(t.start).getTime(), g = x(t.end).getTime();
+    const p = w(e).getTime(), h = w(t.start).getTime(), v = w(t.end).getTime();
     if (p < h)
       return {
         progressPct: 0,
@@ -2115,7 +2155,7 @@ function Re(t, e, i) {
         isPast: !1,
         isFuture: !0
       };
-    if (p >= g)
+    if (p >= v)
       return {
         progressPct: 100,
         label: i.allDay,
@@ -2123,150 +2163,235 @@ function Re(t, e, i) {
         isPast: !0,
         isFuture: !1
       };
-    const v = e.getHours() * 60 + e.getMinutes();
+    const g = e.getHours() * 60 + e.getMinutes();
     return {
-      progressPct: Math.min(100, Math.max(0, v / 1440 * 100)),
+      progressPct: Math.min(100, Math.max(0, g / 1440 * 100)),
       label: i.allDay,
       isOngoing: !0,
       isPast: !1,
       isFuture: !1
     };
   }
-  const a = t.start.getTime(), o = t.end.getTime(), r = e.getTime(), n = Math.max(6e4, o - a);
-  if (r < a)
+  const a = t.start.getTime(), o = t.end.getTime(), n = e.getTime(), r = Math.max(6e4, o - a);
+  if (n < a)
     return {
       progressPct: 0,
-      label: De(n, i),
+      label: Te(r, i),
       isOngoing: !1,
       isPast: !1,
       isFuture: !0
     };
-  if (r >= o)
+  if (n >= o)
     return {
       progressPct: 100,
-      label: De(n, i),
+      label: Te(r, i),
       isOngoing: !1,
       isPast: !0,
       isFuture: !1
     };
-  const l = r - a, s = Math.min(100, Math.max(0, l / n * 100)), d = o - r;
+  const l = n - a, s = Math.min(100, Math.max(0, l / r * 100)), d = o - n;
   return {
     progressPct: s,
-    label: De(d, i),
+    label: Te(d, i),
     isOngoing: !0,
     isPast: !1,
     isFuture: !1
   };
 }
-function ai(t, e) {
+function si(t, e) {
   const i = new Intl.DateTimeFormat(e, { weekday: "short" }).format(t).replace(/\.$/, ""), a = t.getDate(), o = new Intl.DateTimeFormat(e, { month: "short" }).format(t).replace(/\.$/, "");
   return {
     weekdayDay: `${i}. ${a}`,
     month: o
   };
 }
-const ni = 6e4, Pe = /* @__PURE__ */ new Map(), Ae = /* @__PURE__ */ new Map();
-function ri() {
-  Pe.clear();
+const li = 6e4, Le = /* @__PURE__ */ new Map(), ze = /* @__PURE__ */ new Map();
+function ci() {
+  Le.clear();
 }
-function ze(t, e) {
+function Pe(t, e) {
   const i = Array.isArray(t.entities) && t.entities.length > 0 ? t.entities : t.entity ? [t.entity] : [], a = [];
-  return i.forEach((o, r) => {
-    var h, g, v, m, f, _;
-    const n = typeof o == "string" ? { entity: o } : o, l = ((n == null ? void 0 : n.entity) || "").trim();
+  return i.forEach((o, n) => {
+    var h, v, g, m, f, x;
+    const r = typeof o == "string" ? { entity: o } : o, l = ((r == null ? void 0 : r.entity) || "").trim();
     if (!l) return;
-    const s = (h = e == null ? void 0 : e.states) == null ? void 0 : h[l], d = typeof ((g = s == null ? void 0 : s.attributes) == null ? void 0 : g.friendly_name) == "string" ? s.attributes.friendly_name : void 0, p = typeof ((v = s == null ? void 0 : s.attributes) == null ? void 0 : v.icon) == "string" ? s.attributes.icon : void 0;
+    const s = (h = e == null ? void 0 : e.states) == null ? void 0 : h[l], d = typeof ((v = s == null ? void 0 : s.attributes) == null ? void 0 : v.friendly_name) == "string" ? s.attributes.friendly_name : void 0, p = typeof ((g = s == null ? void 0 : s.attributes) == null ? void 0 : g.icon) == "string" ? s.attributes.icon : void 0;
     a.push({
       entity: l,
-      name: ((m = n.name) == null ? void 0 : m.trim()) || d || l,
-      color: ((f = n.color) == null ? void 0 : f.trim()) || M[r % M.length],
-      icon: ((_ = n.icon) == null ? void 0 : _.trim()) || p || Te,
-      hidden: !!n.hidden
+      name: ((m = r.name) == null ? void 0 : m.trim()) || d || l,
+      color: ((f = r.color) == null ? void 0 : f.trim()) || M[n % M.length],
+      icon: ((x = r.icon) == null ? void 0 : x.trim()) || p || Ne,
+      hidden: !!r.hidden
     });
   }), a;
 }
-function pt(t) {
+function mt(t) {
   if (!t)
     return { date: /* @__PURE__ */ new Date(), isDateOnly: !1 };
   if (typeof t == "string") {
     const e = /^\d{4}-\d{2}-\d{2}$/.test(t.trim());
     return {
-      date: e ? dt(t.trim()) : new Date(t),
+      date: e ? ut(t.trim()) : new Date(t),
       isDateOnly: e
     };
   }
   return t.date && !t.dateTime ? {
-    date: dt(t.date),
+    date: ut(t.date),
     isDateOnly: !0
   } : t.dateTime ? {
     date: new Date(t.dateTime),
     isDateOnly: !1
   } : { date: /* @__PURE__ */ new Date(), isDateOnly: !1 };
 }
-function si(t, e, i) {
-  const a = pt(t.start), o = pt(t.end);
+function di(t, e, i) {
+  const a = mt(t.start), o = mt(t.end);
   if (Number.isNaN(a.date.getTime()))
     return null;
-  const r = a.isDateOnly, n = a.date;
-  let l = Number.isNaN(o.date.getTime()) ? new Date(n) : o.date;
-  r && l.getTime() <= n.getTime() ? l = O(n, 1) : !r && l.getTime() < n.getTime() && (l = new Date(n));
-  const s = t.uid || `${n.getTime()}-${i}`;
+  const n = a.isDateOnly, r = a.date;
+  let l = Number.isNaN(o.date.getTime()) ? new Date(r) : o.date;
+  n && l.getTime() <= r.getTime() ? l = B(r, 1) : !n && l.getTime() < r.getTime() && (l = new Date(r));
+  const s = t.uid || `${r.getTime()}-${i}`;
   return {
-    id: `${e.entity}::${s}::${n.toISOString()}`,
+    id: `${e.entity}::${s}::${r.toISOString()}`,
     uid: t.uid || void 0,
     summary: (t.summary || "(Sin título)").trim(),
     description: (t.description || "").trim(),
     location: (t.location || "").trim(),
-    start: n,
+    start: r,
     end: l,
-    allDay: r,
+    allDay: n,
     calendarEntity: e.entity,
     calendarName: e.name,
     color: e.color,
     icon: e.icon
   };
 }
-async function li(t, e, i, a, o = !1) {
-  const r = i.toISOString(), n = a.toISOString(), l = `${e.entity}|${e.name}|${e.color}|${e.icon}|${r}|${n}`;
+async function pi(t, e, i, a, o = !1) {
+  const n = i.toISOString(), r = a.toISOString(), l = `${e.entity}|${e.name}|${e.color}|${e.icon}|${n}|${r}`;
   if (!o) {
-    const p = Pe.get(l);
-    if (p && Date.now() - p.timestamp < ni)
+    const p = Le.get(l);
+    if (p && Date.now() - p.timestamp < li)
       return p.events;
-    const h = Ae.get(l);
+    const h = ze.get(l);
     if (h)
       return h;
   }
   const s = `calendars/${encodeURIComponent(e.entity)}?start=${encodeURIComponent(
-    r
-  )}&end=${encodeURIComponent(n)}`, d = t.callApi("GET", s).then((p) => {
-    const h = (Array.isArray(p) ? p : []).map((g, v) => si(g, e, v)).filter((g) => g !== null);
-    return Pe.set(l, {
+    n
+  )}&end=${encodeURIComponent(r)}`, d = t.callApi("GET", s).then((p) => {
+    const h = (Array.isArray(p) ? p : []).map((v, g) => di(v, e, g)).filter((v) => v !== null);
+    return Le.set(l, {
       timestamp: Date.now(),
       events: h
     }), h;
   }).finally(() => {
-    Ae.delete(l);
+    ze.delete(l);
   });
-  return Ae.set(l, d), d;
+  return ze.set(l, d), d;
 }
-async function ci(t, e, i, a, o = !1) {
+async function hi(t, e, i, a, o = !1) {
   if (!t || e.length === 0)
     return { events: [], failedEntities: [] };
-  const r = await Promise.allSettled(
+  const n = await Promise.allSettled(
     e.map(
-      (s) => li(t, s, i, a, o)
+      (s) => pi(t, s, i, a, o)
     )
-  ), n = [], l = [];
-  return r.forEach((s, d) => {
-    s.status === "fulfilled" ? n.push(...s.value) : l.push(e[d].entity);
-  }), n.sort((s, d) => s.start.getTime() - d.start.getTime()), { events: n, failedEntities: l };
+  ), r = [], l = [];
+  return n.forEach((s, d) => {
+    s.status === "fulfilled" ? r.push(...s.value) : l.push(e[d].entity);
+  }), r.sort((s, d) => s.start.getTime() - d.start.getTime()), { events: r, failedEntities: l };
 }
-var di = Object.defineProperty, pi = Object.getOwnPropertyDescriptor, T = (t, e, i, a) => {
-  for (var o = a > 1 ? void 0 : a ? pi(e, i) : e, r = t.length - 1, n; r >= 0; r--)
-    (n = t[r]) && (o = (a ? n(e, i, o) : n(o)) || o);
-  return a && o && di(e, i, o), o;
+const ui = 500, mi = 250, gi = 10;
+function O(t) {
+  return !!(t && t.action && t.action !== "none");
+}
+function Me(t) {
+  return O(t.tap_action) || O(t.double_tap_action) || O(t.hold_action);
+}
+function vi(t, e, i) {
+  t.dispatchEvent(
+    new CustomEvent("hass-action", {
+      bubbles: !0,
+      composed: !0,
+      detail: { config: e, action: i }
+    })
+  );
+}
+function ue(t) {
+  const e = typeof t.composedPath == "function" ? t.composedPath() : [];
+  for (const i of e) {
+    if (!(i instanceof Element)) continue;
+    const a = i.tagName;
+    if (a === "BUTTON" || a === "A" || a === "INPUT" || a === "SELECT" || a === "TEXTAREA" || a === "HA-CALENDAR-SHARED-HEADER" || a === "HA-CALENDAR-EVENT-DIALOG" || i.getAttribute("data-interactive-slot") === "true")
+      return !0;
+    const o = i.classList;
+    if (o && (o.contains("event-row") || o.contains("event-pill") || o.contains("day-cell") || o.contains("min-event-row") || o.contains("evcard-row") || o.contains("compact-event-item") || o.contains("month-day-cell") || o.contains("carousel-nav-btn") || o.contains("carousel-dot") || o.contains("min-nav-btn")))
+      return !0;
+  }
+  return !1;
+}
+class yi {
+  constructor() {
+    this._states = /* @__PURE__ */ new Map();
+  }
+  _getOrCreateState(e) {
+    let i = this._states.get(e);
+    return i || (i = { startX: 0, startY: 0, held: !1, moved: !1, active: !1 }, this._states.set(e, i)), i;
+  }
+  _clearHoldTimer(e) {
+    e.holdTimer !== void 0 && (window.clearTimeout(e.holdTimer), e.holdTimer = void 0);
+  }
+  _clearTapTimer(e) {
+    e.tapTimer !== void 0 && (window.clearTimeout(e.tapTimer), e.tapTimer = void 0);
+  }
+  handlePointerDown(e, i, a, o) {
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    const n = this._getOrCreateState(i);
+    this._clearHoldTimer(n), n.pointerId = e.pointerId, n.startX = e.clientX, n.startY = e.clientY, n.held = !1, n.moved = !1, n.active = !0, n.lastPointerType = e.pointerType, O(a.hold_action) && (n.holdTimer = window.setTimeout(() => {
+      n.holdTimer = void 0, !(!n.active || n.moved) && (n.held = !0, o("hold"));
+    }, ui));
+  }
+  handlePointerMove(e, i) {
+    const a = this._states.get(i);
+    !a || !a.active || a.moved || a.pointerId !== void 0 && e.pointerId !== a.pointerId || Math.hypot(e.clientX - a.startX, e.clientY - a.startY) > gi && (a.moved = !0, this._clearHoldTimer(a));
+  }
+  handlePointerUp(e, i, a, o) {
+    const n = this._states.get(i);
+    if (!(!n || !n.active) && !(n.pointerId !== void 0 && e.pointerId !== n.pointerId)) {
+      if (this._clearHoldTimer(n), n.active = !1, n.held || n.moved) {
+        this._clearTapTimer(n), n.moved = !1;
+        return;
+      }
+      if (O(a.double_tap_action)) {
+        n.tapTimer !== void 0 ? (this._clearTapTimer(n), o("double_tap")) : n.tapTimer = window.setTimeout(() => {
+          n.tapTimer = void 0, O(a.tap_action) && o("tap");
+        }, mi);
+        return;
+      }
+      this._clearTapTimer(n), O(a.tap_action) && o("tap");
+    }
+  }
+  handlePointerCancel(e) {
+    const i = this._states.get(e);
+    i && (this._clearHoldTimer(i), this._clearTapTimer(i), i.active = !1, i.held = !1, i.moved = !1);
+  }
+  handleContextMenu(e, i, a) {
+    if (!O(a.hold_action)) return;
+    const o = this._states.get(i);
+    (o != null && o.held || (o == null ? void 0 : o.lastPointerType) === "touch" || (o == null ? void 0 : o.lastPointerType) === "pen") && e.preventDefault();
+  }
+  destroy() {
+    for (const e of this._states.values())
+      this._clearHoldTimer(e), this._clearTapTimer(e);
+    this._states.clear();
+  }
+}
+var fi = Object.defineProperty, bi = Object.getOwnPropertyDescriptor, z = (t, e, i, a) => {
+  for (var o = a > 1 ? void 0 : a ? bi(e, i) : e, n = t.length - 1, r; n >= 0; n--)
+    (r = t[n]) && (o = (a ? r(e, i, o) : r(o)) || o);
+  return a && o && fi(e, i, o), o;
 };
-let E = class extends j {
+let E = class extends U {
   constructor() {
     super(...arguments), this.cardTitle = "", this.periodLabel = "", this.entities = [], this.hiddenEntities = /* @__PURE__ */ new Set(), this.showEntityToggles = !0, this.showNavigation = !0, this.uppercasePeriod = !1, this.loading = !1, this.compact = !1;
   }
@@ -2280,7 +2405,7 @@ let E = class extends j {
     );
   }
   render() {
-    var t, e, i, a, o, r, n;
+    var t, e, i, a, o, n, r;
     return c`
       <div class="header-root ${this.compact ? "is-compact" : ""}">
         <div class="header-top">
@@ -2324,8 +2449,8 @@ let E = class extends j {
                   <button
                     class="icon-btn ${this.loading ? "spinning" : ""}"
                     type="button"
-                    title=${((r = this.strings) == null ? void 0 : r.refresh) || "Refresh"}
-                    aria-label=${((n = this.strings) == null ? void 0 : n.refresh) || "Refresh"}
+                    title=${((n = this.strings) == null ? void 0 : n.refresh) || "Refresh"}
+                    aria-label=${((r = this.strings) == null ? void 0 : r.refresh) || "Refresh"}
                     @click=${() => this._emit("cal-refresh")}
                   >
                     <ha-icon icon="mdi:refresh"></ha-icon>
@@ -2342,7 +2467,7 @@ let E = class extends j {
                     <button
                       type="button"
                       class="entity-chip ${s ? "is-hidden" : ""}"
-                      style="--chip-color: ${l.color}; --chip-bg: ${ge(
+                      style="--chip-color: ${l.color}; --chip-bg: ${ye(
         l.color,
         0.14
       )};"
@@ -2361,7 +2486,7 @@ let E = class extends j {
     `;
   }
 };
-E.styles = J`
+E.styles = ee`
     :host {
       display: block;
     }
@@ -2548,45 +2673,45 @@ E.styles = J`
       white-space: nowrap;
     }
   `;
-T([
+z([
   b({ type: String })
 ], E.prototype, "cardTitle", 2);
-T([
+z([
   b({ type: String })
 ], E.prototype, "periodLabel", 2);
-T([
+z([
   b({ type: Array })
 ], E.prototype, "entities", 2);
-T([
+z([
   b({ attribute: !1 })
 ], E.prototype, "hiddenEntities", 2);
-T([
+z([
   b({ type: Boolean })
 ], E.prototype, "showEntityToggles", 2);
-T([
+z([
   b({ type: Boolean })
 ], E.prototype, "showNavigation", 2);
-T([
+z([
   b({ type: Boolean })
 ], E.prototype, "uppercasePeriod", 2);
-T([
+z([
   b({ type: Boolean })
 ], E.prototype, "loading", 2);
-T([
+z([
   b({ type: Boolean })
 ], E.prototype, "compact", 2);
-T([
+z([
   b({ attribute: !1 })
 ], E.prototype, "strings", 2);
-E = T([
-  ee("ha-calendar-shared-header")
+E = z([
+  te("ha-calendar-shared-header")
 ], E);
-var hi = Object.defineProperty, ui = Object.getOwnPropertyDescriptor, H = (t, e, i, a) => {
-  for (var o = a > 1 ? void 0 : a ? ui(e, i) : e, r = t.length - 1, n; r >= 0; r--)
-    (n = t[r]) && (o = (a ? n(e, i, o) : n(o)) || o);
-  return a && o && hi(e, i, o), o;
+var _i = Object.defineProperty, wi = Object.getOwnPropertyDescriptor, I = (t, e, i, a) => {
+  for (var o = a > 1 ? void 0 : a ? wi(e, i) : e, n = t.length - 1, r; n >= 0; n--)
+    (r = t[n]) && (o = (a ? r(e, i, o) : r(o)) || o);
+  return a && o && _i(e, i, o), o;
 };
-let z = class extends j {
+let T = class extends U {
   constructor() {
     super(...arguments), this.event = null, this.dayDate = null, this.dayEvents = [], this.locale = "en-US", this.lang = "en", this.dimCompletedEvents = !0, this.now = /* @__PURE__ */ new Date(), this._handleKeydown = (t) => {
       t.key === "Escape" && this._close();
@@ -2622,8 +2747,8 @@ let z = class extends j {
     );
   }
   _renderEventDetail(t) {
-    var i, a, o, r, n, l, s;
-    const e = oi(
+    var i, a, o, n, r, l, s;
+    const e = ri(
       t,
       this.locale,
       this.lang,
@@ -2634,7 +2759,7 @@ let z = class extends j {
         <div class="header-badge-row">
           <span
             class="calendar-badge"
-            style="background: ${ge(t.color, 0.16)}; color: ${t.color};"
+            style="background: ${ye(t.color, 0.16)}; color: ${t.color};"
           >
             <ha-icon .icon=${t.icon}></ha-icon>
             <span>${t.calendarName}</span>
@@ -2664,7 +2789,7 @@ let z = class extends j {
               <div class="detail-row">
                 <ha-icon icon="mdi:map-marker-outline"></ha-icon>
                 <div>
-                  <div class="detail-label">${((r = this.strings) == null ? void 0 : r.location) || "Location"}</div>
+                  <div class="detail-label">${((n = this.strings) == null ? void 0 : n.location) || "Location"}</div>
                   <div class="detail-value">${t.location}</div>
                 </div>
               </div>
@@ -2675,7 +2800,7 @@ let z = class extends j {
                 <ha-icon icon="mdi:text"></ha-icon>
                 <div>
                   <div class="detail-label">
-                    ${((n = this.strings) == null ? void 0 : n.description) || "Description"}
+                    ${((r = this.strings) == null ? void 0 : r.description) || "Description"}
                   </div>
                   <div class="detail-value description-text">${t.description}</div>
                 </div>
@@ -2701,7 +2826,7 @@ let z = class extends j {
   _renderDayList() {
     var e, i, a;
     if (!this.dayDate) return u;
-    const t = Fe(this.dayDate, this.locale);
+    const t = je(this.dayDate, this.locale);
     return c`
       <div class="dialog-header">
         <div class="header-badge-row">
@@ -2723,15 +2848,15 @@ let z = class extends j {
       <div class="dialog-body day-list-body">
         ${this.dayEvents.length === 0 ? c`<div class="empty-day">${((a = this.strings) == null ? void 0 : a.noEvents) || "No events"}</div>` : this.dayEvents.map((o) => {
       var l;
-      const r = this.dimCompletedEvents && ve(o, this.now), n = o.allDay ? ((l = this.strings) == null ? void 0 : l.allDay) || "All day" : `${ye(o.start, this.locale)} – ${ye(
+      const n = this.dimCompletedEvents && fe(o, this.now), r = o.allDay ? ((l = this.strings) == null ? void 0 : l.allDay) || "All day" : `${be(o.start, this.locale)} – ${be(
         o.end,
         this.locale
       )}`;
       return c`
                 <button
                   type="button"
-                  class="day-event-row ${r ? "is-past" : ""}"
-                  style="--ev-color: ${o.color}; --ev-bg: ${ge(
+                  class="day-event-row ${n ? "is-past" : ""}"
+                  style="--ev-color: ${o.color}; --ev-bg: ${ye(
         o.color,
         0.12
       )};"
@@ -2741,7 +2866,7 @@ let z = class extends j {
                   <div class="row-main">
                     <div class="row-title">${o.summary}</div>
                     <div class="row-sub">
-                      <span>${n}</span>
+                      <span>${r}</span>
                       <span>·</span>
                       <span>${o.calendarName}</span>
                     </div>
@@ -2770,7 +2895,7 @@ let z = class extends j {
     `;
   }
 };
-z.styles = J`
+T.styles = ee`
     .backdrop {
       position: fixed;
       inset: 0;
@@ -3008,48 +3133,48 @@ z.styles = J`
       color: var(--secondary-text-color, #727272);
     }
   `;
-H([
+I([
   b({ attribute: !1 })
-], z.prototype, "event", 2);
-H([
+], T.prototype, "event", 2);
+I([
   b({ attribute: !1 })
-], z.prototype, "dayDate", 2);
-H([
+], T.prototype, "dayDate", 2);
+I([
   b({ type: Array })
-], z.prototype, "dayEvents", 2);
-H([
+], T.prototype, "dayEvents", 2);
+I([
   b({ type: String })
-], z.prototype, "locale", 2);
-H([
+], T.prototype, "locale", 2);
+I([
   b({ type: String })
-], z.prototype, "lang", 2);
-H([
+], T.prototype, "lang", 2);
+I([
   b({ attribute: !1 })
-], z.prototype, "strings", 2);
-H([
+], T.prototype, "strings", 2);
+I([
   b({ type: Boolean })
-], z.prototype, "dimCompletedEvents", 2);
-H([
+], T.prototype, "dimCompletedEvents", 2);
+I([
   b({ attribute: !1 })
-], z.prototype, "now", 2);
-z = H([
-  ee("ha-calendar-event-dialog")
-], z);
-var mi = Object.defineProperty, N = (t, e, i, a) => {
-  for (var o = void 0, r = t.length - 1, n; r >= 0; r--)
-    (n = t[r]) && (o = n(e, i, o) || o);
-  return o && mi(e, i, o), o;
+], T.prototype, "now", 2);
+T = I([
+  te("ha-calendar-event-dialog")
+], T);
+var xi = Object.defineProperty, N = (t, e, i, a) => {
+  for (var o = void 0, n = t.length - 1, r; n >= 0; n--)
+    (r = t[n]) && (o = r(e, i, o) || o);
+  return o && xi(e, i, o), o;
 };
-function Ie(t) {
+function We(t) {
   const e = Object.keys((t == null ? void 0 : t.states) || {}).filter((i) => i.startsWith("calendar.")).slice(0, 3);
   return e.length > 0 ? e.map((i, a) => {
     var l, s, d;
-    const o = (l = t == null ? void 0 : t.states) == null ? void 0 : l[i], r = typeof ((s = o == null ? void 0 : o.attributes) == null ? void 0 : s.friendly_name) == "string" ? o.attributes.friendly_name : void 0, n = typeof ((d = o == null ? void 0 : o.attributes) == null ? void 0 : d.icon) == "string" ? o.attributes.icon : "mdi:calendar";
+    const o = (l = t == null ? void 0 : t.states) == null ? void 0 : l[i], n = typeof ((s = o == null ? void 0 : o.attributes) == null ? void 0 : s.friendly_name) == "string" ? o.attributes.friendly_name : void 0, r = typeof ((d = o == null ? void 0 : o.attributes) == null ? void 0 : d.icon) == "string" ? o.attributes.icon : "mdi:calendar";
     return {
       entity: i,
-      name: r,
+      name: n,
       color: M[a % M.length],
-      icon: n
+      icon: r
     };
   }) : [
     {
@@ -3066,9 +3191,9 @@ function Ie(t) {
     }
   ];
 }
-const We = class We extends j {
+const Ye = class Ye extends U {
   constructor() {
-    super(...arguments), this._anchorDate = x(/* @__PURE__ */ new Date()), this._events = [], this._loading = !1, this._failedEntities = [], this._hiddenEntities = /* @__PURE__ */ new Set(), this._selectedEvent = null, this._selectedDayDate = null, this._currentNow = /* @__PURE__ */ new Date(), this._lastFetchKey = "", this._fetchRequestId = 0;
+    super(...arguments), this._anchorDate = w(/* @__PURE__ */ new Date()), this._events = [], this._loading = !1, this._failedEntities = [], this._hiddenEntities = /* @__PURE__ */ new Set(), this._selectedEvent = null, this._selectedDayDate = null, this._currentNow = /* @__PURE__ */ new Date(), this._lastFetchKey = "", this._fetchRequestId = 0, this._gestures = new yi();
   }
   connectedCallback() {
     super.connectedCallback();
@@ -3083,25 +3208,25 @@ const We = class We extends j {
   }
   handleDayRollover(e, i) {
     if (this.autoFollowToday() && !D(this._anchorDate, i)) {
-      this._anchorDate = x(i);
+      this._anchorDate = w(i);
       return;
     }
-    !D(e, i) && D(this._anchorDate, e) && (this._anchorDate = x(i));
+    !D(e, i) && D(this._anchorDate, e) && (this._anchorDate = w(i));
   }
   disconnectedCallback() {
-    super.disconnectedCallback(), this._tickerId !== void 0 && (window.clearInterval(this._tickerId), this._tickerId = void 0);
+    super.disconnectedCallback(), this._tickerId !== void 0 && (window.clearInterval(this._tickerId), this._tickerId = void 0), this._gestures.destroy();
   }
   static async getConfigElement() {
     var e, i, a;
     try {
-      const o = window, r = await ((e = o.loadCardHelpers) == null ? void 0 : e.call(o));
-      if (r && !customElements.get("ha-selector")) {
-        const n = await r.createCardElement({ type: "entities", entities: [] });
-        await ((a = (i = n == null ? void 0 : n.constructor) == null ? void 0 : i.getConfigElement) == null ? void 0 : a.call(i));
+      const o = window, n = await ((e = o.loadCardHelpers) == null ? void 0 : e.call(o));
+      if (n && !customElements.get("ha-selector")) {
+        const r = await n.createCardElement({ type: "entities", entities: [] });
+        await ((a = (i = r == null ? void 0 : r.constructor) == null ? void 0 : i.getConfigElement) == null ? void 0 : a.call(i));
       }
     } catch {
     }
-    return document.createElement(ut);
+    return document.createElement(vt);
   }
   setConfig(e) {
     if (!e)
@@ -3110,7 +3235,7 @@ const We = class We extends j {
       first_day_of_week: 1,
       ...e
     };
-    const i = ze(this._config, this.hass);
+    const i = Pe(this._config, this.hass);
     this._hiddenEntities = new Set(
       i.filter((a) => a.hidden).map((a) => a.entity)
     ), this._lastFetchKey = "";
@@ -3153,9 +3278,9 @@ const We = class We extends j {
       now: this._currentNow
     };
   }
-  renderMinimalDayBlock(e, i, a, o, r = !0) {
-    var g, v;
-    const n = ai(e, a), l = !!((g = this._config) != null && g.use_entity_color), s = ((v = this._config) == null ? void 0 : v.show_current_day) !== !1, d = this.shouldDimCompletedEvents(), p = _t(
+  renderMinimalDayBlock(e, i, a, o, n = !0) {
+    var v, g;
+    const r = si(e, a), l = !!((v = this._config) != null && v.use_entity_color), s = ((g = this._config) == null ? void 0 : g.show_current_day) !== !1, d = this.shouldDimCompletedEvents(), p = Et(
       i,
       this.getDayFilterOptions()
     ), h = D(e, this._currentNow) ? o.noEvents : o.noEventsDay;
@@ -3163,25 +3288,25 @@ const We = class We extends j {
       <div class="min-day-row">
         ${s ? c`
               <div class="min-date-col">
-                <span class="min-date-day">${n.weekdayDay}</span>
-                <span class="min-date-month">${n.month}</span>
+                <span class="min-date-day">${r.weekdayDay}</span>
+                <span class="min-date-month">${r.month}</span>
               </div>
             ` : u}
 
         <div class="min-events-col">
           ${p.length === 0 ? c`<div class="min-empty-text">${h}</div>` : p.map((m) => {
-      const f = Re(
+      const f = Ue(
         m,
         this._currentNow,
         o
-      ), _ = d && f.isPast, S = m.allDay ? o.allDay : `${B(m.start)} - ${B(m.end)}`, L = l ? `--min-ev-accent: ${m.color};` : "", C = m.summary && m.summary !== "(Sin título)" ? m.summary : m.calendarName;
+      ), x = d && f.isPast, S = m.allDay ? o.allDay : `${H(m.start)} - ${H(m.end)}`, L = l ? `--min-ev-accent: ${m.color};` : "", C = m.summary && m.summary !== "(Sin título)" ? m.summary : m.calendarName;
       return c`
                   <button
                     type="button"
-                    class="min-event-item ${_ ? "is-past" : ""}"
+                    class="min-event-item ${x ? "is-past" : ""}"
                     style=${L}
-                    @click=${(F) => {
-        F.stopPropagation(), this._selectedEvent = m;
+                    @click=${(R) => {
+        R.stopPropagation(), this._selectedEvent = m;
       }}
                   >
                     <div class="min-event-top">
@@ -3194,7 +3319,7 @@ const We = class We extends j {
 
                     <div class="min-event-sub">
                       <span class="min-event-duration">${f.label}</span>
-                      ${r ? c`
+                      ${n ? c`
                             <div
                               class="min-progress-track"
                               role="progressbar"
@@ -3218,37 +3343,37 @@ const We = class We extends j {
   }
   _triggerFetchIfNeeded(e) {
     if (!this.hass || !this._config) return;
-    const i = ze(this._config, this.hass);
+    const i = Pe(this._config, this.hass);
     if (i.length === 0) {
       this._events = [], this._failedEntities = [], this._lastFetchKey = "";
       return;
     }
-    const { start: a, end: o } = this.getFetchRange(), n = `${i.map((l) => `${l.entity}|${l.name}|${l.color}|${l.icon}`).join(";")}::${a.toISOString()}::${o.toISOString()}`;
-    !e && n === this._lastFetchKey || (this._lastFetchKey = n, this._loadEvents(i, a, o, e));
+    const { start: a, end: o } = this.getFetchRange(), r = `${i.map((l) => `${l.entity}|${l.name}|${l.color}|${l.icon}`).join(";")}::${a.toISOString()}::${o.toISOString()}`;
+    !e && r === this._lastFetchKey || (this._lastFetchKey = r, this._loadEvents(i, a, o, e));
   }
   async _loadEvents(e, i, a, o) {
     if (!this.hass) return;
-    const r = ++this._fetchRequestId;
+    const n = ++this._fetchRequestId;
     this._loading = !0;
     try {
-      const n = await ci(
+      const r = await hi(
         this.hass,
         e,
         i,
         a,
         o
       );
-      if (r !== this._fetchRequestId) return;
-      this._events = n.events, this._failedEntities = n.failedEntities;
+      if (n !== this._fetchRequestId) return;
+      this._events = r.events, this._failedEntities = r.failedEntities;
     } catch {
-      if (r !== this._fetchRequestId) return;
-      this._failedEntities = e.map((n) => n.entity);
+      if (n !== this._fetchRequestId) return;
+      this._failedEntities = e.map((r) => r.entity);
     } finally {
-      r === this._fetchRequestId && (this._loading = !1);
+      n === this._fetchRequestId && (this._loading = !1);
     }
   }
   _handleRefresh() {
-    ri(), this._triggerFetchIfNeeded(!0);
+    ci(), this._triggerFetchIfNeeded(!0);
   }
   _handleToggleEntity(e) {
     var o;
@@ -3269,22 +3394,82 @@ const We = class We extends j {
     this._selectedEvent = ((i = e.detail) == null ? void 0 : i.event) || null;
   }
   _getDayDialogEvents(e) {
-    return this._selectedDayDate ? V(
+    return this._selectedDayDate ? q(
       e,
       this._selectedDayDate,
       this.getDayFilterOptions()
     ) : [];
   }
+  _getCardActionConfig(e) {
+    var i, a, o, n;
+    return {
+      entity: (i = e[0]) == null ? void 0 : i.entity,
+      tap_action: ((a = this._config) == null ? void 0 : a.tap_action) ?? { action: "none" },
+      double_tap_action: ((o = this._config) == null ? void 0 : o.double_tap_action) ?? { action: "none" },
+      hold_action: ((n = this._config) == null ? void 0 : n.hold_action) ?? { action: "none" }
+    };
+  }
+  _dispatchCardAction(e, i) {
+    vi(this, this._getCardActionConfig(e), i);
+  }
+  _handleCardPointerDown(e, i) {
+    if (ue(e)) return;
+    const a = this._getCardActionConfig(i);
+    Me(a) && this._gestures.handlePointerDown(
+      e,
+      "card",
+      a,
+      (o) => this._dispatchCardAction(i, o)
+    );
+  }
+  _handleCardPointerMove(e) {
+    this._gestures.handlePointerMove(e, "card");
+  }
+  _handleCardPointerUp(e, i) {
+    if (ue(e)) {
+      this._gestures.handlePointerCancel("card");
+      return;
+    }
+    const a = this._getCardActionConfig(i);
+    Me(a) && this._gestures.handlePointerUp(
+      e,
+      "card",
+      a,
+      (o) => this._dispatchCardAction(i, o)
+    );
+  }
+  _handleCardPointerCancel() {
+    this._gestures.handlePointerCancel("card");
+  }
+  _handleCardContextMenu(e, i) {
+    ue(e) || this._gestures.handleContextMenu(e, "card", this._getCardActionConfig(i));
+  }
+  _handleCardKeyDown(e, i) {
+    if (ue(e)) return;
+    const a = this._getCardActionConfig(i);
+    O(a.tap_action) && (e.key === "Enter" || e.key === " ") && (e.preventDefault(), this._dispatchCardAction(i, "tap"));
+  }
   render() {
     if (!this._config) return u;
-    const e = gt(this._config.language, this.hass), i = Dt(e, this.hass), a = mt[e], o = ze(this._config, this.hass), r = this._events.filter(
-      (p) => !this._hiddenEntities.has(p.calendarEntity)
-    ), n = this.useSharedHeader(), l = this._config.show_entity_toggles !== !1, s = this.isMinimalSurface(), d = Xt(this._config);
+    const e = ft(this._config.language, this.hass), i = zt(e, this.hass), a = yt[e], o = Pe(this._config, this.hass), n = this._events.filter(
+      (g) => !this._hiddenEntities.has(g.calendarEntity)
+    ), r = this.useSharedHeader(), l = this._config.show_entity_toggles !== !1, s = this.isMinimalSurface(), d = ei(this._config), p = this._getCardActionConfig(o), h = Me(p), v = h ? `${d.style}${d.style ? ";" : ""}cursor:pointer;` : d.style;
     return c`
-      <ha-card class=${d.className} style=${d.style}>
+      <ha-card
+        class=${d.className}
+        style=${v}
+        tabindex=${h ? "0" : u}
+        role=${h ? "button" : u}
+        @pointerdown=${h ? (g) => this._handleCardPointerDown(g, o) : u}
+        @pointermove=${h ? (g) => this._handleCardPointerMove(g) : u}
+        @pointerup=${h ? (g) => this._handleCardPointerUp(g, o) : u}
+        @pointercancel=${h ? () => this._handleCardPointerCancel() : u}
+        @contextmenu=${h ? (g) => this._handleCardContextMenu(g, o) : u}
+        @keydown=${h ? (g) => this._handleCardKeyDown(g, o) : u}
+      >
         ${!s || this._loading ? c`<div class="loading-bar ${this._loading ? "active" : ""}"></div>` : u}
 
-        ${n ? c`
+        ${r ? c`
               <ha-calendar-shared-header
                 .cardTitle=${this._config.title || ""}
                 .periodLabel=${this.getPeriodLabel(i)}
@@ -3325,7 +3510,7 @@ const We = class We extends j {
                 @cal-event-click=${this._handleEventClick}
               >
                 ${this.renderCalendarBody(
-      r,
+      n,
       o,
       i,
       e,
@@ -3338,7 +3523,7 @@ const We = class We extends j {
       <ha-calendar-event-dialog
         .event=${this._selectedEvent}
         .dayDate=${this._selectedDayDate}
-        .dayEvents=${this._getDayDialogEvents(r)}
+        .dayEvents=${this._getDayDialogEvents(n)}
         .dimCompletedEvents=${this.shouldDimCompletedEvents()}
         .now=${this._currentNow}
         .locale=${i}
@@ -3350,8 +3535,8 @@ const We = class We extends j {
     `;
   }
 };
-We.styles = [we];
-let $ = We;
+Ye.styles = [xe];
+let $ = Ye;
 N([
   b({ attribute: !1 })
 ], $.prototype, "hass");
@@ -3382,14 +3567,14 @@ N([
 N([
   A()
 ], $.prototype, "_currentNow");
-var gi = Object.defineProperty, vi = Object.getOwnPropertyDescriptor, je = (t, e, i, a) => {
-  for (var o = a > 1 ? void 0 : a ? vi(e, i) : e, r = t.length - 1, n; r >= 0; r--)
-    (n = t[r]) && (o = (a ? n(e, i, o) : n(o)) || o);
-  return a && o && gi(e, i, o), o;
+var $i = Object.defineProperty, ki = Object.getOwnPropertyDescriptor, Ge = (t, e, i, a) => {
+  for (var o = a > 1 ? void 0 : a ? ki(e, i) : e, n = t.length - 1, r; n >= 0; n--)
+    (r = t[n]) && (o = (a ? r(e, i, o) : r(o)) || o);
+  return a && o && $i(e, i, o), o;
 };
-let le = class extends $ {
+let ce = class extends $ {
   constructor() {
-    super(...arguments), this._focusedDay = x(/* @__PURE__ */ new Date()), this._carouselIndex = 0, this._touchStartX = null, this._touchStartY = null;
+    super(...arguments), this._focusedDay = w(/* @__PURE__ */ new Date()), this._carouselIndex = 0, this._touchStartX = null, this._touchStartY = null;
   }
   _getLayout() {
     var t;
@@ -3405,7 +3590,7 @@ let le = class extends $ {
     return ((t = this._config) == null ? void 0 : t.event_display) === "dots" ? "dots" : "pills";
   }
   _focusDay(t) {
-    this._focusedDay = x(t), this._carouselIndex = 0;
+    this._focusedDay = w(t), this._carouselIndex = 0;
   }
   _stepCarousel(t, e) {
     const i = Math.max(0, e - 2), a = Math.min(i, Math.max(0, this._carouselIndex + t));
@@ -3421,13 +3606,13 @@ let le = class extends $ {
     if (this._touchStartX === null || this._touchStartY === null) return;
     const i = (l = t.changedTouches) == null ? void 0 : l[0], a = this._touchStartX, o = this._touchStartY;
     if (this._touchStartX = null, this._touchStartY = null, !i || e <= 2) return;
-    const r = i.clientX - a, n = i.clientY - o;
-    Math.abs(r) >= 32 && Math.abs(r) > Math.abs(n) && this._stepCarousel(r < 0 ? 1 : -1, e);
+    const n = i.clientX - a, r = i.clientY - o;
+    Math.abs(n) >= 32 && Math.abs(n) > Math.abs(r) && this._stepCarousel(n < 0 ? 1 : -1, e);
   }
   static getStubConfig(t) {
     return {
-      type: `custom:${fe}`,
-      entities: Ie(t),
+      type: `custom:${_e}`,
+      entities: We(t),
       first_day_of_week: 1,
       layout: "classic",
       calendar_size: "normal",
@@ -3481,14 +3666,14 @@ let le = class extends $ {
     const t = this._getGridDays();
     return {
       start: t[0].date,
-      end: xe(t[t.length - 1].date)
+      end: $e(t[t.length - 1].date)
     };
   }
   getPeriodLabel(t) {
-    return ti(this._anchorDate, t);
+    return ai(this._anchorDate, t);
   }
   navigatePrev() {
-    this._anchorDate = ct(this._anchorDate, -1), this._focusDay(
+    this._anchorDate = ht(this._anchorDate, -1), this._focusDay(
       new Date(
         this._anchorDate.getFullYear(),
         this._anchorDate.getMonth(),
@@ -3497,7 +3682,7 @@ let le = class extends $ {
     );
   }
   navigateNext() {
-    this._anchorDate = ct(this._anchorDate, 1), this._focusDay(
+    this._anchorDate = ht(this._anchorDate, 1), this._focusDay(
       new Date(
         this._anchorDate.getFullYear(),
         this._anchorDate.getMonth(),
@@ -3513,7 +3698,7 @@ let le = class extends $ {
     D(t, e) || (D(this._focusedDay, t) && this._focusDay(e), this._anchorDate.getFullYear() === t.getFullYear() && this._anchorDate.getMonth() === t.getMonth() && (e.getFullYear() !== t.getFullYear() || e.getMonth() !== t.getMonth()) && (this._anchorDate = new Date(e.getFullYear(), e.getMonth(), 1, 0, 0, 0, 0)));
   }
   _getGridDays() {
-    return Qt(
+    return ti(
       this._anchorDate.getFullYear(),
       this._anchorDate.getMonth(),
       this.getFirstDayOfWeek()
@@ -3529,12 +3714,12 @@ let le = class extends $ {
     return c`
       <div class="day-dots ${a}">
         ${t.map((o) => {
-      const r = i && ve(o, this._currentNow), n = o.allDay ? `${o.calendarName}: ${o.summary}` : `${B(o.start)} ${o.summary} (${o.calendarName})`;
+      const n = i && fe(o, this._currentNow), r = o.allDay ? `${o.calendarName}: ${o.summary}` : `${H(o.start)} ${o.summary} (${o.calendarName})`;
       return c`
             <span
-              class="event-dot ${o.allDay ? "all-day" : "timed"} ${r ? "is-past" : ""}"
+              class="event-dot ${o.allDay ? "all-day" : "timed"} ${n ? "is-past" : ""}"
               style="--ev-color: ${o.color};"
-              title=${n}
+              title=${r}
             ></span>
           `;
     })}
@@ -3542,16 +3727,16 @@ let le = class extends $ {
       </div>
     `;
   }
-  _renderCompactFocusBar(t, e, i, a, o, r) {
-    var v;
-    const n = new Intl.DateTimeFormat(e, {
+  _renderCompactFocusBar(t, e, i, a, o, n) {
+    var g;
+    const r = new Intl.DateTimeFormat(e, {
       weekday: "long"
-    }).format(this._focusedDay), l = !!((v = this._config) != null && v.use_entity_color), s = t.length, d = Math.max(0, s - 2), p = Math.min(Math.max(0, this._carouselIndex), d), h = t.slice(p, p + 2), g = D(this._focusedDay, this._currentNow) ? i.noEvents : i.noEventsDay;
+    }).format(this._focusedDay), l = !!((g = this._config) != null && g.use_entity_color), s = t.length, d = Math.max(0, s - 2), p = Math.min(Math.max(0, this._carouselIndex), d), h = t.slice(p, p + 2), v = D(this._focusedDay, this._currentNow) ? i.noEvents : i.noEventsDay;
     return c`
       <div class="compact-focus-bar ${a ? "" : "no-date-col"}">
         ${a ? c`
               <div class="compact-date-col">
-                <span class="compact-weekday">${n}</span>
+                <span class="compact-weekday">${r}</span>
                 <span class="compact-day-hero">${this._focusedDay.getDate()}</span>
               </div>
             ` : u}
@@ -3561,22 +3746,22 @@ let le = class extends $ {
           @touchstart=${this._onCarouselTouchStart}
           @touchend=${(m) => this._onCarouselTouchEnd(m, s)}
         >
-          ${s === 0 ? c`<div class="compact-empty-text">${g}</div>` : c`
+          ${s === 0 ? c`<div class="compact-empty-text">${v}</div>` : c`
                 <div
                   class="compact-events-slots ${h.length > 1 ? "cols-2" : "cols-1"}"
                 >
                   ${h.map((m) => {
-      const f = Re(
+      const f = Ue(
         m,
         this._currentNow,
         i
-      ), _ = r && f.isPast, S = m.allDay ? i.allDay : `${B(m.start)} - ${B(m.end)}`, L = m.summary && m.summary !== "(Sin título)" ? m.summary : m.calendarName, C = l ? `--slot-accent: ${m.color};` : "--slot-accent: var(--cal-accent);";
+      ), x = n && f.isPast, S = m.allDay ? i.allDay : `${H(m.start)} - ${H(m.end)}`, L = m.summary && m.summary !== "(Sin título)" ? m.summary : m.calendarName, C = l ? `--slot-accent: ${m.color};` : "--slot-accent: var(--cal-accent);";
       return c`
                       <button
                         type="button"
-                        class="compact-event-slot ${_ ? "is-past" : ""}"
+                        class="compact-event-slot ${x ? "is-past" : ""}"
                         style=${C}
-                        @click=${(F) => this._onEventPillClick(F, m)}
+                        @click=${(R) => this._onEventPillClick(R, m)}
                       >
                         <div class="compact-slot-time-row">
                           ${l ? c`<span class="compact-slot-dot"></span>` : u}
@@ -3635,14 +3820,14 @@ let le = class extends $ {
       </div>
     `;
   }
-  _renderCompactGrid(t, e, i, a, o, r, n, l, s, d) {
+  _renderCompactGrid(t, e, i, a, o, n, r, l, s, d) {
     return c`
       <div class="compact-grid-wrap">
         <div
-          class="compact-weekday-row ${r ? "with-weeks" : ""}"
+          class="compact-weekday-row ${n ? "with-weeks" : ""}"
           role="row"
         >
-          ${r ? c`<div class="compact-week-col-header">${d.weekAbbr}</div>` : u}
+          ${n ? c`<div class="compact-week-col-header">${d.weekAbbr}</div>` : u}
           ${e.map(
       (p) => c`<div class="compact-weekday-cell">${p}</div>`
     )}
@@ -3650,28 +3835,28 @@ let le = class extends $ {
 
         <div class="compact-weeks-container">
           ${t.map((p) => {
-      const h = p.some((g) => D(g.date, this._focusedDay));
+      const h = p.some((v) => D(v.date, this._focusedDay));
       return c`
               <div
-                class="compact-week-row ${r ? "with-weeks" : ""} ${h ? "is-active-week" : ""}"
+                class="compact-week-row ${n ? "with-weeks" : ""} ${h ? "is-active-week" : ""}"
               >
-                ${r ? c`<div class="compact-week-number-cell">${p[0].weekNumber}</div>` : u}
-                ${p.map((g) => {
-        if (!g.isCurrentMonth)
+                ${n ? c`<div class="compact-week-number-cell">${p[0].weekNumber}</div>` : u}
+                ${p.map((v) => {
+        if (!v.isCurrentMonth)
           return c`<div class="compact-day-cell outside-month" aria-hidden="true"></div>`;
-        const v = V(i, g.date, a), m = v.slice(0, o), f = v.length - m.length, _ = D(g.date, this._focusedDay), S = l && g.isToday;
+        const g = q(i, v.date, a), m = g.slice(0, o), f = g.length - m.length, x = D(v.date, this._focusedDay), S = l && v.isToday;
         return c`
                     <button
                       type="button"
-                      class="compact-day-cell ${S ? "is-today" : ""} ${_ ? "is-focused" : ""}"
+                      class="compact-day-cell ${S ? "is-today" : ""} ${x ? "is-focused" : ""}"
                       @click=${() => {
-          this._focusDay(g.date), !n && v.length > 0 && this._openDayList(g.date);
+          this._focusDay(v.date), !r && g.length > 0 && this._openDayList(v.date);
         }}
                     >
                       <span
-                        class="compact-day-num ${_ ? "is-focused-badge" : ""} ${S ? "is-today-badge" : ""}"
+                        class="compact-day-num ${x ? "is-focused-badge" : ""} ${S ? "is-today-badge" : ""}"
                       >
-                        ${g.date.getDate()}
+                        ${v.date.getDate()}
                       </span>
                       ${m.length > 0 ? this._renderDayDots(
           m,
@@ -3690,14 +3875,14 @@ let le = class extends $ {
     `;
   }
   renderCalendarBody(t, e, i, a, o) {
-    const r = this._getLayout(), n = this._getCalendarSize(), l = this._getEventDisplay(), s = !!this._config.show_week_numbers, d = this._config.show_month_grid !== !1, p = this._config.show_day_summary !== !1, h = this._config.show_progress_bar !== !1, g = r === "compact" || l === "dots" ? 4 : n === "compact" ? 2 : 3, v = Math.max(1, this._config.max_events_per_day ?? g), m = this._config.show_current_day !== !1, f = this.shouldDimCompletedEvents(), _ = this.getDayFilterOptions(), S = Jt(this.getFirstDayOfWeek(), i), L = this._getGridDays(), C = [];
+    const n = this._getLayout(), r = this._getCalendarSize(), l = this._getEventDisplay(), s = !!this._config.show_week_numbers, d = this._config.show_month_grid !== !1, p = this._config.show_day_summary !== !1, h = this._config.show_progress_bar !== !1, v = n === "compact" || l === "dots" ? 4 : r === "compact" ? 2 : 3, g = Math.max(1, this._config.max_events_per_day ?? v), m = this._config.show_current_day !== !1, f = this.shouldDimCompletedEvents(), x = this.getDayFilterOptions(), S = ii(this.getFirstDayOfWeek(), i), L = this._getGridDays(), C = [];
     for (let k = 0; k < L.length; k += 7)
       C.push(L.slice(k, k + 7));
-    const F = V(t, this._focusedDay, _);
-    return r === "compact" ? c`
-        <div class="month-root size-${n} display-dots layout-compact">
+    const R = q(t, this._focusedDay, x);
+    return n === "compact" ? c`
+        <div class="month-root size-${r} display-dots layout-compact">
           ${p ? this._renderCompactFocusBar(
-      F,
+      R,
       i,
       o,
       m,
@@ -3708,8 +3893,8 @@ let le = class extends $ {
       C,
       S,
       t,
-      _,
-      v,
+      x,
+      g,
       s,
       p,
       m,
@@ -3718,7 +3903,7 @@ let le = class extends $ {
     ) : u}
         </div>
       ` : c`
-      <div class="month-root size-${n} display-${l} layout-classic">
+      <div class="month-root size-${r} display-${l} layout-classic">
         ${d ? c`
               <div class="month-grid-wrap">
                 <div
@@ -3740,68 +3925,68 @@ let le = class extends $ {
                       <div class="week-row ${s ? "with-weeks" : ""}">
                         ${s ? c`<div class="week-number-cell">${k[0].weekNumber}</div>` : u}
                         ${k.map((P) => {
-        const y = V(t, P.date, _), te = y.slice(0, v), _e = y.length - te.length, kt = D(P.date, this._focusedDay), Ge = m && P.isToday;
+        const y = q(t, P.date, x), ie = y.slice(0, g), ke = y.length - ie.length, Ct = D(P.date, this._focusedDay), Ve = m && P.isToday;
         return c`
                             <div
-                              class="day-cell ${P.isCurrentMonth ? "" : "outside-month"} ${Ge ? "is-today" : ""} ${kt ? "is-focused" : ""}"
+                              class="day-cell ${P.isCurrentMonth ? "" : "outside-month"} ${Ve ? "is-today" : ""} ${Ct ? "is-focused" : ""}"
                               @click=${() => {
           this._focusDay(P.date), !p && y.length > 0 && this._openDayList(P.date);
         }}
                             >
                               <div class="day-cell-top">
-                                <span class="day-num ${Ge ? "today-circle" : ""}">
+                                <span class="day-num ${Ve ? "today-circle" : ""}">
                                   ${P.date.getDate()}
                                 </span>
                               </div>
 
                               <div class="day-events">
                                 ${l === "dots" ? this._renderDayDots(
-          te,
-          _e,
+          ie,
+          ke,
           f
         ) : c`
-                                      ${te.map((w) => {
-          const Ke = f && ve(w, this._currentNow);
-          return w.allDay ? c`
+                                      ${ie.map((_) => {
+          const qe = f && fe(_, this._currentNow);
+          return _.allDay ? c`
                                               <button
                                                 type="button"
-                                                class="event-pill all-day ${Ke ? "is-past" : ""}"
-                                                style="--ev-color: ${w.color};"
-                                                title=${`${w.calendarName}: ${w.summary}`}
-                                                @click=${($e) => this._onEventPillClick($e, w)}
+                                                class="event-pill all-day ${qe ? "is-past" : ""}"
+                                                style="--ev-color: ${_.color};"
+                                                title=${`${_.calendarName}: ${_.summary}`}
+                                                @click=${(Ee) => this._onEventPillClick(Ee, _)}
                                               >
-                                                <ha-icon class="pill-icon" .icon=${w.icon}></ha-icon>
-                                                <span class="pill-text">${w.summary}</span>
+                                                <ha-icon class="pill-icon" .icon=${_.icon}></ha-icon>
+                                                <span class="pill-text">${_.summary}</span>
                                               </button>
                                             ` : c`
                                               <button
                                                 type="button"
-                                                class="event-pill timed ${Ke ? "is-past" : ""}"
-                                                style="--ev-color: ${w.color}; --ev-bg: ${ge(
-            w.color,
+                                                class="event-pill timed ${qe ? "is-past" : ""}"
+                                                style="--ev-color: ${_.color}; --ev-bg: ${ye(
+            _.color,
             0.14
           )};"
-                                                title=${`${B(w.start)} ${w.summary} (${w.calendarName})`}
-                                                @click=${($e) => this._onEventPillClick($e, w)}
+                                                title=${`${H(_.start)} ${_.summary} (${_.calendarName})`}
+                                                @click=${(Ee) => this._onEventPillClick(Ee, _)}
                                               >
                                                 <span class="pill-dot"></span>
                                                 <span class="pill-time">
-                                                  ${B(w.start)}
+                                                  ${H(_.start)}
                                                 </span>
-                                                <span class="pill-text">${w.summary}</span>
+                                                <span class="pill-text">${_.summary}</span>
                                               </button>
                                             `;
         })}
 
-                                      ${_e > 0 ? c`
+                                      ${ke > 0 ? c`
                                             <button
                                               type="button"
                                               class="more-btn"
-                                              @click=${(w) => {
-          w.stopPropagation(), this._openDayList(P.date);
+                                              @click=${(_) => {
+          _.stopPropagation(), this._openDayList(P.date);
         }}
                                             >
-                                              +<span class="more-num">${_e}</span><span class="more-word"> ${o.moreEvents}</span>
+                                              +<span class="more-num">${ke}</span><span class="more-word"> ${o.moreEvents}</span>
                                             </button>
                                           ` : u}
                                     `}
@@ -3820,7 +4005,7 @@ let le = class extends $ {
               <div class="month-focused-summary">
                 ${this.renderMinimalDayBlock(
       this._focusedDay,
-      F,
+      R,
       i,
       o,
       h
@@ -3831,9 +4016,9 @@ let le = class extends $ {
     `;
   }
 };
-le.styles = [
-  we,
-  J`
+ce.styles = [
+  xe,
+  ee`
       .month-root {
         container-type: inline-size;
         display: flex;
@@ -4549,25 +4734,25 @@ le.styles = [
       }
     `
 ];
-je([
+Ge([
   A()
-], le.prototype, "_focusedDay", 2);
-je([
+], ce.prototype, "_focusedDay", 2);
+Ge([
   A()
-], le.prototype, "_carouselIndex", 2);
-le = je([
-  ee(fe)
-], le);
-var yi = Object.getOwnPropertyDescriptor, fi = (t, e, i, a) => {
-  for (var o = a > 1 ? void 0 : a ? yi(e, i) : e, r = t.length - 1, n; r >= 0; r--)
-    (n = t[r]) && (o = n(o) || o);
+], ce.prototype, "_carouselIndex", 2);
+ce = Ge([
+  te(_e)
+], ce);
+var Ei = Object.getOwnPropertyDescriptor, Si = (t, e, i, a) => {
+  for (var o = a > 1 ? void 0 : a ? Ei(e, i) : e, n = t.length - 1, r; n >= 0; n--)
+    (r = t[n]) && (o = r(o) || o);
   return o;
 };
-let Me = class extends $ {
+let He = class extends $ {
   static getStubConfig(t) {
     return {
-      type: `custom:${de}`,
-      entities: Ie(t),
+      type: `custom:${pe}`,
+      entities: We(t),
       show_week_number: !0,
       show_progress_bar: !0,
       show_navigation: !1,
@@ -4596,32 +4781,32 @@ let Me = class extends $ {
   }
   getFetchRange() {
     return {
-      start: x(this._anchorDate),
-      end: xe(this._anchorDate)
+      start: w(this._anchorDate),
+      end: $e(this._anchorDate)
     };
   }
   getPeriodLabel(t) {
-    return Fe(this._anchorDate, t);
+    return je(this._anchorDate, t);
   }
   navigatePrev() {
-    this._anchorDate = O(this._anchorDate, -1);
+    this._anchorDate = B(this._anchorDate, -1);
   }
   navigateNext() {
-    this._anchorDate = O(this._anchorDate, 1);
+    this._anchorDate = B(this._anchorDate, 1);
   }
   navigateToday() {
-    this._anchorDate = x(/* @__PURE__ */ new Date());
+    this._anchorDate = w(/* @__PURE__ */ new Date());
   }
   renderCalendarBody(t, e, i, a, o) {
-    const r = V(
+    const n = q(
       t,
       this._anchorDate,
       this.getDayFilterOptions()
-    ), n = this._config.show_week_number !== !1, l = this._config.show_progress_bar !== !1, s = !!this._config.show_navigation, d = xt(this._anchorDate);
+    ), r = this._config.show_week_number !== !1, l = this._config.show_progress_bar !== !1, s = !!this._config.show_navigation, d = kt(this._anchorDate);
     return c`
-      ${n || s ? c`
+      ${r || s ? c`
             <div class="minimal-top-bar">
-              ${n ? c`<span class="week-pill">${At(d, a, o)}</span>` : c`<span></span>`}
+              ${r ? c`<span class="week-pill">${Pt(d, a, o)}</span>` : c`<span></span>`}
 
               ${s ? c`
                     <div class="min-nav-group">
@@ -4658,7 +4843,7 @@ let Me = class extends $ {
       <div class="min-days-stack">
         ${this.renderMinimalDayBlock(
       this._anchorDate,
-      r,
+      n,
       i,
       o,
       l
@@ -4667,21 +4852,21 @@ let Me = class extends $ {
     `;
   }
 };
-Me.styles = [we];
-Me = fi([
-  ee(de)
-], Me);
-var bi = Object.getOwnPropertyDescriptor, wi = (t, e, i, a) => {
-  for (var o = a > 1 ? void 0 : a ? bi(e, i) : e, r = t.length - 1, n; r >= 0; r--)
-    (n = t[r]) && (o = n(o) || o);
+He.styles = [xe];
+He = Si([
+  te(pe)
+], He);
+var Ci = Object.getOwnPropertyDescriptor, Di = (t, e, i, a) => {
+  for (var o = a > 1 ? void 0 : a ? Ci(e, i) : e, n = t.length - 1, r; n >= 0; n--)
+    (r = t[n]) && (o = r(o) || o);
   return o;
 };
-let Ne = class extends $ {
+let Oe = class extends $ {
   static getStubConfig(t) {
     return {
-      type: `custom:${Q}`,
+      type: `custom:${J}`,
       title: "Focus Agenda",
-      entities: Ie(t),
+      entities: We(t),
       max_previous_events: 2,
       max_upcoming_events: 2,
       show_all_day_events: !0,
@@ -4714,21 +4899,21 @@ let Ne = class extends $ {
   }
   getFetchRange() {
     return {
-      start: x(this._anchorDate),
-      end: xe(this._anchorDate)
+      start: w(this._anchorDate),
+      end: $e(this._anchorDate)
     };
   }
   getPeriodLabel(t) {
-    return Fe(this._anchorDate, t);
+    return je(this._anchorDate, t);
   }
   navigatePrev() {
-    this._anchorDate = O(this._anchorDate, -1);
+    this._anchorDate = B(this._anchorDate, -1);
   }
   navigateNext() {
-    this._anchorDate = O(this._anchorDate, 1);
+    this._anchorDate = B(this._anchorDate, 1);
   }
   navigateToday() {
-    this._anchorDate = x(/* @__PURE__ */ new Date());
+    this._anchorDate = w(/* @__PURE__ */ new Date());
   }
   _renderSectionHeader(t) {
     return c`
@@ -4741,19 +4926,19 @@ let Ne = class extends $ {
   }
   _renderCompactEventRow(t, e, i, a) {
     var d;
-    const r = !!((d = this._config) != null && d.use_entity_color) ? `--min-ev-accent: ${t.color};` : "", n = t.summary && t.summary !== "(Sin título)" ? t.summary : t.calendarName, l = ii(t, e, i.allDay), s = a.isCurrent ? Re(t, this._currentNow, i) : null;
+    const n = !!((d = this._config) != null && d.use_entity_color) ? `--min-ev-accent: ${t.color};` : "", r = t.summary && t.summary !== "(Sin título)" ? t.summary : t.calendarName, l = ni(t, e, i.allDay), s = a.isCurrent ? Ue(t, this._currentNow, i) : null;
     return c`
       <button
         type="button"
         class="evcard-row ${a.isCurrent ? "is-current" : ""} ${a.isPrevious ? "is-previous" : ""} ${a.isPast ? "is-past" : ""}"
-        style=${r}
+        style=${n}
         @click=${(p) => {
       p.stopPropagation(), this._selectedEvent = t;
     }}
       >
         <div class="evcard-row-line">
           <ha-icon class="evcard-ev-icon" .icon=${t.icon}></ha-icon>
-          <span class="evcard-ev-summary">${n}</span>
+          <span class="evcard-ev-summary">${r}</span>
           <span class="evcard-ev-sep">-</span>
           <span class="evcard-ev-time">${l}</span>
         </div>
@@ -4776,18 +4961,18 @@ let Ne = class extends $ {
     `;
   }
   renderCalendarBody(t, e, i, a, o) {
-    const r = this._currentNow.getTime(), n = this._config.show_all_day_events !== !1, l = this._config.all_day_position === "bottom" ? "bottom" : "top", s = this._config.show_completed_events !== !1, d = this.shouldDimCompletedEvents(), p = this._config.show_progress_bar !== !1, h = !!this._config.show_entity_toggles, g = typeof this._config.max_previous_events == "number" ? Math.max(0, Math.floor(this._config.max_previous_events)) : 2, v = typeof this._config.max_upcoming_events == "number" ? Math.max(0, Math.floor(this._config.max_upcoming_events)) : 2, m = V(t, this._anchorDate, {
-      showAllDay: n,
+    const n = this._currentNow.getTime(), r = this._config.show_all_day_events !== !1, l = this._config.all_day_position === "bottom" ? "bottom" : "top", s = this._config.show_completed_events !== !1, d = this.shouldDimCompletedEvents(), p = this._config.show_progress_bar !== !1, h = !!this._config.show_entity_toggles, v = typeof this._config.max_previous_events == "number" ? Math.max(0, Math.floor(this._config.max_previous_events)) : 2, g = typeof this._config.max_upcoming_events == "number" ? Math.max(0, Math.floor(this._config.max_upcoming_events)) : 2, m = q(t, this._anchorDate, {
+      showAllDay: r,
       allDayPosition: l,
       showCompleted: !0,
       now: this._currentNow
     }), f = m.filter(
-      (y) => !y.allDay && y.end.getTime() <= r
-    ), _ = s && g > 0 ? f.slice(-g) : [], S = m.filter(
-      (y) => !y.allDay && y.start.getTime() <= r && y.end.getTime() > r
-    ), L = m.filter((y) => y.allDay), C = l === "bottom" ? [...S, ...L] : [...L, ...S], F = m.filter(
-      (y) => !y.allDay && y.start.getTime() > r
-    ), k = v > 0 ? F.slice(0, v) : [], P = _.length > 0 || C.length > 0 || k.length > 0;
+      (y) => !y.allDay && y.end.getTime() <= n
+    ), x = s && v > 0 ? f.slice(-v) : [], S = m.filter(
+      (y) => !y.allDay && y.start.getTime() <= n && y.end.getTime() > n
+    ), L = m.filter((y) => y.allDay), C = l === "bottom" ? [...S, ...L] : [...L, ...S], R = m.filter(
+      (y) => !y.allDay && y.start.getTime() > n
+    ), k = g > 0 ? R.slice(0, g) : [], P = x.length > 0 || C.length > 0 || k.length > 0;
     return c`
       <div class="evcard-root">
         ${this._config.title || h && e.length > 0 ? c`
@@ -4802,11 +4987,11 @@ let Ne = class extends $ {
                 ${h && e.length > 0 ? c`
                       <div class="evcard-mini-chips">
                         ${e.map((y) => {
-      const te = this._hiddenEntities.has(y.entity);
+      const ie = this._hiddenEntities.has(y.entity);
       return c`
                             <button
                               type="button"
-                              class="evcard-chip ${te ? "is-hidden" : ""}"
+                              class="evcard-chip ${ie ? "is-hidden" : ""}"
                               title=${y.name}
                               style="--chip-color: ${y.color};"
                               @click=${() => this._handleToggleEntity(
@@ -4827,11 +5012,11 @@ let Ne = class extends $ {
 
         ${P ? c`
               <div class="evcard-sections">
-                ${_.length > 0 ? c`
+                ${x.length > 0 ? c`
                       <div class="evcard-section">
                         ${this._renderSectionHeader(o.previousEventsSection)}
                         <div class="evcard-list">
-                          ${_.map(
+                          ${x.map(
       (y) => this._renderCompactEventRow(y, a, o, {
         isCurrent: !1,
         isPrevious: !0,
@@ -4880,9 +5065,9 @@ let Ne = class extends $ {
     `;
   }
 };
-Ne.styles = [
-  we,
-  J`
+Oe.styles = [
+  xe,
+  ee`
       .evcard-root {
         display: flex;
         flex-direction: column;
@@ -5093,15 +5278,15 @@ Ne.styles = [
       }
     `
 ];
-Ne = wi([
-  ee(Q)
-], Ne);
-var xi = Object.defineProperty, _i = Object.getOwnPropertyDescriptor, Ue = (t, e, i, a) => {
-  for (var o = a > 1 ? void 0 : a ? _i(e, i) : e, r = t.length - 1, n; r >= 0; r--)
-    (n = t[r]) && (o = (a ? n(e, i, o) : n(o)) || o);
-  return a && o && xi(e, i, o), o;
+Oe = Di([
+  te(J)
+], Oe);
+var Ai = Object.defineProperty, Ti = Object.getOwnPropertyDescriptor, Ke = (t, e, i, a) => {
+  for (var o = a > 1 ? void 0 : a ? Ti(e, i) : e, n = t.length - 1, r; n >= 0; n--)
+    (r = t[n]) && (o = (a ? r(e, i, o) : r(o)) || o);
+  return a && o && Ai(e, i, o), o;
 };
-let ce = class extends j {
+let de = class extends U {
   setConfig(t) {
     this._config = { ...t };
   }
@@ -5137,12 +5322,12 @@ let ce = class extends j {
     a.name || delete a.name, a.icon || delete a.icon, a.color || delete a.color, i[t] = a, this._updateEntities(i);
   }
   _addEntity() {
-    var r;
-    const t = this._getEntities(), e = new Set(t.map((n) => n.entity)), i = Object.keys(((r = this.hass) == null ? void 0 : r.states) || {}).filter((n) => n.startsWith("calendar.")).sort(), a = i.find((n) => !e.has(n)) || i[0] || "", o = M[t.length % M.length];
+    var n;
+    const t = this._getEntities(), e = new Set(t.map((r) => r.entity)), i = Object.keys(((n = this.hass) == null ? void 0 : n.states) || {}).filter((r) => r.startsWith("calendar.")).sort(), a = i.find((r) => !e.has(r)) || i[0] || "", o = M[t.length % M.length];
     t.push({
       entity: a,
       color: o,
-      icon: Te
+      icon: Ne
     }), this._updateEntities(t);
   }
   _removeEntity(t) {
@@ -5158,7 +5343,7 @@ let ce = class extends j {
   _getCardKind() {
     var e;
     const t = (((e = this._config) == null ? void 0 : e.type) || "").toLowerCase();
-    return t.includes(Q) || t.includes("event") ? "focus-event" : t.includes(de) || t.includes("day") ? "day" : "month";
+    return t.includes(J) || t.includes("event") ? "focus-event" : t.includes(pe) || t.includes("day") ? "day" : "month";
   }
   _normalizeHexForColorInput(t, e = 0) {
     const i = (t || "").trim();
@@ -5173,27 +5358,27 @@ let ce = class extends j {
           .value=${t.entity || ""}
           .includeDomains=${["calendar"]}
           allow-custom-entity
-          @value-changed=${(r) => this._updateEntityAt(e, { entity: r.detail.value })}
+          @value-changed=${(n) => this._updateEntityAt(e, { entity: n.detail.value })}
         ></ha-entity-picker>
       `;
-    const a = Object.keys(((o = this.hass) == null ? void 0 : o.states) || {}).filter((r) => r.startsWith("calendar.")).sort();
+    const a = Object.keys(((o = this.hass) == null ? void 0 : o.states) || {}).filter((n) => n.startsWith("calendar.")).sort();
     return c`
       <div class="entity-fallback-inputs">
         ${a.length > 0 ? c`
               <select
                 .value=${a.includes(t.entity) ? t.entity : ""}
-                @change=${(r) => {
-      const n = r.target.value;
-      n && this._updateEntityAt(e, { entity: n });
+                @change=${(n) => {
+      const r = n.target.value;
+      r && this._updateEntityAt(e, { entity: r });
     }}
               >
                 <option value="">-- calendar.* --</option>
-                ${a.map((r) => {
+                ${a.map((n) => {
       var l, s, d, p;
-      const n = (p = (d = (s = (l = this.hass) == null ? void 0 : l.states) == null ? void 0 : s[r]) == null ? void 0 : d.attributes) == null ? void 0 : p.friendly_name;
+      const r = (p = (d = (s = (l = this.hass) == null ? void 0 : l.states) == null ? void 0 : s[n]) == null ? void 0 : d.attributes) == null ? void 0 : p.friendly_name;
       return c`
-                    <option value=${r} ?selected=${t.entity === r}>
-                      ${n ? `${n} (${r})` : r}
+                    <option value=${n} ?selected=${t.entity === n}>
+                      ${r ? `${r} (${n})` : n}
                     </option>
                   `;
     })}
@@ -5203,8 +5388,8 @@ let ce = class extends j {
           type="text"
           .value=${t.entity || ""}
           placeholder="calendar.personal"
-          @change=${(r) => this._updateEntityAt(e, {
-      entity: r.target.value.trim()
+          @change=${(n) => this._updateEntityAt(e, {
+      entity: n.target.value.trim()
     })}
         />
       </div>
@@ -5219,7 +5404,7 @@ let ce = class extends j {
         ></ha-icon-picker>
       ` : c`
       <div class="icon-preview-input">
-        <ha-icon .icon=${t.icon || Te}></ha-icon>
+        <ha-icon .icon=${t.icon || Ne}></ha-icon>
         <input
           type="text"
           .value=${t.icon || ""}
@@ -5233,7 +5418,7 @@ let ce = class extends j {
   }
   render() {
     if (!this._config) return u;
-    const t = gt(this._config.language, this.hass), e = mt[t], i = this._getCardKind(), a = this._getEntities(), o = this._config.first_day_of_week ?? 1, r = this._config.language, n = i !== "month", l = typeof this._config.background_opacity == "number" ? this._config.background_opacity : this._config.transparent ? 0 : 100;
+    const t = ft(this._config.language, this.hass), e = yt[t], i = this._getCardKind(), a = this._getEntities(), o = this._config.first_day_of_week ?? 1, n = this._config.language, r = i !== "month", l = typeof this._config.background_opacity == "number" ? this._config.background_opacity : this._config.transparent ? 0 : 100;
     return c`
       <div class="editor-root">
         <!-- General Section -->
@@ -5279,10 +5464,10 @@ let ce = class extends j {
     )}
               >
                 <option value="">${e.editorLangAuto}</option>
-                ${Object.keys(Xe).map(
+                ${Object.keys(et).map(
       (s) => c`
-                    <option value=${s} ?selected=${r === s}>
-                      ${Xe[s]}
+                    <option value=${s} ?selected=${n === s}>
+                      ${et[s]}
                     </option>
                   `
     )}
@@ -5303,7 +5488,7 @@ let ce = class extends j {
                     />
                     <span>${e.editorShowToggles}</span>
                   </label>
-                ` : n ? c`
+                ` : r ? c`
                     <label class="checkbox-row">
                       <input
                         type="checkbox"
@@ -5667,20 +5852,61 @@ let ce = class extends j {
                 </div>
               `}
         </div>
+
+        <!-- Interactions Section -->
+        <div class="section-card">
+          <div class="section-header">
+            <ha-icon icon="mdi:gesture-tap"></ha-icon>
+            <span>${e.editorInteractionsSection}</span>
+          </div>
+          <ha-form
+            .hass=${this.hass}
+            .data=${{
+      tap_action: this._config.tap_action ?? { action: "none" },
+      double_tap_action: this._config.double_tap_action ?? { action: "none" },
+      hold_action: this._config.hold_action ?? { action: "none" }
+    }}
+            .schema=${[
+      {
+        name: "tap_action",
+        label: e.editorTapAction,
+        selector: { ui_action: { default_action: "none" } }
+      },
+      {
+        name: "double_tap_action",
+        label: e.editorDoubleTapAction,
+        selector: { ui_action: { default_action: "none" } }
+      },
+      {
+        name: "hold_action",
+        label: e.editorHoldAction,
+        selector: { ui_action: { default_action: "none" } }
+      }
+    ]}
+            .computeLabel=${(s) => s.label || s.name}
+            @value-changed=${(s) => {
+      var d;
+      s.stopPropagation(), !(!((d = s.detail) != null && d.value) || !this._config) && this._emitConfig({
+        ...this._config,
+        ...s.detail.value
+      });
+    }}
+          ></ha-form>
+        </div>
       </div>
     `;
   }
   _renderMonthOptions(t, e) {
-    const i = t.layout === "compact" ? "compact" : "classic", a = t.calendar_size || (t.compact === !0 ? "compact" : "normal"), o = t.event_display === "dots" ? "dots" : "pills", r = i === "compact" || o === "dots" ? 4 : a === "compact" ? 2 : 3;
+    const i = t.layout === "compact" ? "compact" : "classic", a = t.calendar_size || (t.compact === !0 ? "compact" : "normal"), o = t.event_display === "dots" ? "dots" : "pills", n = i === "compact" || o === "dots" ? 4 : a === "compact" ? 2 : 3;
     return c`
       <div class="two-col">
         <div class="field">
           <label>${e.editorLayout}</label>
           <select
             .value=${i}
-            @change=${(n) => this._updateField(
+            @change=${(r) => this._updateField(
       "layout",
-      n.target.value
+      r.target.value
     )}
           >
             <option value="classic" ?selected=${i === "classic"}>
@@ -5696,8 +5922,8 @@ let ce = class extends j {
           <label>${e.editorCalendarSize}</label>
           <select
             .value=${a}
-            @change=${(n) => {
-      const l = n.target.value;
+            @change=${(r) => {
+      const l = r.target.value;
       if (!this._config) return;
       const s = {
         ...this._config,
@@ -5725,9 +5951,9 @@ let ce = class extends j {
                 <label>${e.editorEventDisplay}</label>
                 <select
                   .value=${o}
-                  @change=${(n) => this._updateField(
+                  @change=${(r) => this._updateField(
       "event_display",
-      n.target.value
+      r.target.value
     )}
                 >
                   <option value="pills" ?selected=${o === "pills"}>
@@ -5746,10 +5972,10 @@ let ce = class extends j {
             type="number"
             min="1"
             max="12"
-            .value=${String(t.max_events_per_day ?? r)}
-            @change=${(n) => this._updateField(
+            .value=${String(t.max_events_per_day ?? n)}
+            @change=${(r) => this._updateField(
       "max_events_per_day",
-      Math.max(1, Number(n.target.value) || r)
+      Math.max(1, Number(r.target.value) || n)
     )}
           />
         </div>
@@ -5760,9 +5986,9 @@ let ce = class extends j {
           <input
             type="checkbox"
             .checked=${!!t.show_week_numbers}
-            @change=${(n) => this._updateField(
+            @change=${(r) => this._updateField(
       "show_week_numbers",
-      n.target.checked
+      r.target.checked
     )}
           />
           <span>${e.editorShowWeekNumbers}</span>
@@ -5772,9 +5998,9 @@ let ce = class extends j {
           <input
             type="checkbox"
             .checked=${t.show_month_grid !== !1}
-            @change=${(n) => this._updateField(
+            @change=${(r) => this._updateField(
       "show_month_grid",
-      n.target.checked
+      r.target.checked
     )}
           />
           <span>${e.editorShowMonthGrid}</span>
@@ -5784,9 +6010,9 @@ let ce = class extends j {
           <input
             type="checkbox"
             .checked=${t.show_day_summary !== !1}
-            @change=${(n) => this._updateField(
+            @change=${(r) => this._updateField(
       "show_day_summary",
-      n.target.checked
+      r.target.checked
     )}
           />
           <span>${e.editorShowDaySummary}</span>
@@ -5797,9 +6023,9 @@ let ce = class extends j {
                 <input
                   type="checkbox"
                   .checked=${t.show_progress_bar !== !1}
-                  @change=${(n) => this._updateField(
+                  @change=${(r) => this._updateField(
       "show_progress_bar",
-      n.target.checked
+      r.target.checked
     )}
                 />
                 <span>${e.editorShowProgressBar}</span>
@@ -5885,7 +6111,7 @@ let ce = class extends j {
     `;
   }
 };
-ce.styles = J`
+de.styles = ee`
     :host {
       display: block;
     }
@@ -6110,60 +6336,60 @@ ce.styles = J`
       }
     }
   `;
-Ue([
+Ke([
   b({ attribute: !1 })
-], ce.prototype, "hass", 2);
-Ue([
+], de.prototype, "hass", 2);
+Ke([
   A()
-], ce.prototype, "_config", 2);
-ce = Ue([
-  ee(ut)
-], ce);
-if (!customElements.get(Ye)) {
-  const t = customElements.get(fe);
-  t && customElements.define(Ye, class extends t {
-  });
-}
-if (!customElements.get(Ve)) {
-  const t = customElements.get(de);
-  t && customElements.define(Ve, class extends t {
-  });
-}
-if (!customElements.get(qe)) {
-  const t = customElements.get(Q);
-  t && customElements.define(qe, class extends t {
+], de.prototype, "_config", 2);
+de = Ke([
+  te(vt)
+], de);
+if (!customElements.get(Xe)) {
+  const t = customElements.get(_e);
+  t && customElements.define(Xe, class extends t {
   });
 }
 if (!customElements.get(Ze)) {
-  const t = customElements.get(Q);
+  const t = customElements.get(pe);
   t && customElements.define(Ze, class extends t {
   });
 }
-const $i = [
+if (!customElements.get(Qe)) {
+  const t = customElements.get(J);
+  t && customElements.define(Qe, class extends t {
+  });
+}
+if (!customElements.get(Je)) {
+  const t = customElements.get(J);
+  t && customElements.define(Je, class extends t {
+  });
+}
+const zi = [
   {
-    type: fe,
+    type: _e,
     name: "Simple Calendar - Month (Multi-Entity)",
     description: "Scalable monthly calendar view with pills or dots, daily details, and multi-calendar support.",
     preview: !0
   },
   {
-    type: de,
+    type: pe,
     name: "Simple Calendar - Day (Multi-Entity)",
     description: "Minimalist daily agenda widget with week pill, progress bars, and multi-calendar support.",
     preview: !0
   },
   {
-    type: Q,
+    type: J,
     name: "Simple Calendar - Focus Event (Multi-Entity)",
     description: "Compact now/next event tracker displaying previous, current (with progress bar), and upcoming events.",
     preview: !0
   }
 ];
 window.customCards = window.customCards || [];
-for (const t of $i)
+for (const t of zi)
   window.customCards.some((e) => e.type === t.type) || window.customCards.push(t);
 console.info(
-  `%c SIMPLE-CALENDARS %c v${Et} `,
+  `%c SIMPLE-CALENDARS %c v${Dt} `,
   "color: white; background: #1a73e8; font-weight: 700; border-radius: 4px 0 0 4px; padding: 2px 6px;",
   "color: #1a73e8; background: #e8f0fe; font-weight: 700; border-radius: 0 4px 4px 0; padding: 2px 6px;"
 );

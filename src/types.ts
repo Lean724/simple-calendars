@@ -1,3 +1,7 @@
+import type { ActionConfig } from './utils/action-gesture-controller';
+
+export type { ActionConfig };
+
 export interface HassEntityAttributes {
   friendly_name?: string;
   icon?: string;
@@ -109,6 +113,9 @@ export interface BaseCalendarCardConfig {
   hide_border?: boolean;
   hide_shadow?: boolean;
   border_radius?: number;
+  tap_action?: ActionConfig;
+  double_tap_action?: ActionConfig;
+  hold_action?: ActionConfig;
 }
 
 export type MonthCalendarSize = 'compact' | 'normal' | 'large';
